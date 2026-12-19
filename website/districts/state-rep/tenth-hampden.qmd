@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Tenth Hampden"
 title: "Massachusetts Tenth Hampden State Representative District"
-description: "The Massachusetts Tenth Hampden State Representative District is located entirely in Springfield and is currently represented by Democratic incumbent Carlos Gonzalez of Springfield. The district has a predominantly minority population (84%) with high poverty rates (42%), and Gonzalez has been re-elected without opposition since first winning the seat in 2014."
+description: "The Tenth Hampden State Representative District covers parts of Springfield and is home to about 45,000 people. Carlos Gonzalez (D-Springfield) first won the seat in 2014 and was re-elected without opposition in 2026."
 open-graph:
   image: "tenth-hampden.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

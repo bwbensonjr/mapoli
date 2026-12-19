@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Seventeenth Middlesex"
 title: "Massachusetts Seventeenth Middlesex State Representative District"
-description: "The Seventeenth Middlesex State Representative District primarily covers portions of Lowell and one precinct of Tewksbury, with a population of 45,189. The current incumbent is Democratic Representative Vanna Howard of Lowell, who has held the seat since 2020 and was most recently reelected in 2024 with 78% of the vote."
+description: "The Seventeenth Middlesex State Representative District covers parts of Lowell and Tewksbury. John Drinkwater (D-Lowell) won the seat in November 2026, running unopposed in the general election."
 open-graph:
   image: "seventeenth-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Fifth Norfolk"
 title: "Massachusetts Fifth Norfolk State Representative District"
-description: "The Fifth Norfolk State Representative District is located in Massachusetts and includes parts of Braintree and precincts 1 and 2 of Holbrook. The current incumbent is Mark J. Cusack, a Democrat from Braintree who has held this seat since 2010 and ran unopposed in the 2022 and 2024 elections."
+description: "The Fifth Norfolk State Representative District covers Braintree and parts of Holbrook. Mark J. Cusack (D-Braintree) first won the seat in 2010 and was re-elected in 2026 with 70% of the vote."
 open-graph:
   image: "fifth-norfolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

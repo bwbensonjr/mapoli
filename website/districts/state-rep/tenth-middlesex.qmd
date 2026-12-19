@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Tenth Middlesex"
 title: "Massachusetts Tenth Middlesex State Representative District"
-description: "The Massachusetts Tenth Middlesex State Representative District includes portions of Newton, Waltham, and Watertown, covering an area of 5 square miles with a population of 43,110. The district is currently represented by incumbent John J. Lawn, Jr. (D-Watertown), who has held the seat since winning a special election in 2011 and has run unopposed in most recent elections."
+description: "The Tenth Middlesex State Representative District covers parts of Waltham, Newton and Watertown. John J. Lawn, Jr. (D-Watertown) first won the seat in a 2011 special election and was re-elected without opposition in 2026."
 open-graph:
   image: "tenth-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

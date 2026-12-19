@@ -9,7 +9,7 @@ params:
   office_name: "U.S. House"
   district_name: "Fifth"
 title: "Massachusetts Fifth U.S. House District"
-description: "This Massachusetts Fifth U.S. House District is currently represented by incumbent Democratic Representative Katherine M. Clark from Revere. The district covers eastern Massachusetts communities including parts of Cambridge, Arlington, Framingham, Lexington, Malden, Medford, and several other municipalities in the greater Boston area."
+description: "Massachusetts' Fifth Congressional District spans 23 municipalities, including Framingham, Malden, Waltham, Arlington, Revere, Medford and parts of Cambridge. Katherine M. Clark (D-Revere) first won the seat in a 2013 special election and was re-elected without opposition in 2026."
 open-graph:
   image: "fifth.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

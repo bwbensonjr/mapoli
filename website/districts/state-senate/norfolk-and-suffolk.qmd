@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "Norfolk and Suffolk"
 title: "Massachusetts Norfolk and Suffolk State Senate District"
-description: "The Norfolk and Suffolk State Senate District in Massachusetts is represented by incumbent Michael F. Rush (D-Boston), who has run unopposed since at least 2012. The district encompasses parts of Boston as well as Dedham, Norwood, Walpole, and Westwood, with a population of 183,656 that is predominantly white (69%) with 31% minority residents."
+description: "The Norfolk and Suffolk State Senate District includes Walpole, Norwood, Dedham, Westwood and parts of Boston. Persis S. Yu (D-Boston) won the seat in November 2026, running unopposed."
 open-graph:
   image: "norfolk-and-suffolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

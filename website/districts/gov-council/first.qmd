@@ -9,7 +9,7 @@ params:
   office_name: "Governor's Council"
   district_name: "First"
 title: "Massachusetts First Governor's Council District"
-description: "The First Governor's Council District in Massachusetts encompasses southeastern Massachusetts, including Cape Cod, the Islands (Martha's Vineyard and Nantucket), and the South Coast region. The current incumbent is Democrat Joseph C. Ferreira of Swansea, who has held the position since 2014 and won his most recent election in 2022 with 100% of the vote (unopposed)."
+description: "The First Governor's Council District covers 49 municipalities across southeastern Massachusetts, including New Bedford, Fall River, Plymouth, Taunton and Barnstable, along with Cape Cod, Martha's Vineyard and Nantucket. Joseph C. Ferreira (D-Swansea) first won the seat in 2014 and was re-elected without opposition in 2026."
 open-graph:
   image: "first.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

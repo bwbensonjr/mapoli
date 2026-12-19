@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Fifth Essex"
 title: "Massachusetts Fifth Essex State Representative District"
-description: "The Massachusetts Fifth Essex State Representative District encompasses Essex, Gloucester, Manchester-by-the-Sea, and Rockport, with a population of approximately 44,000. It is currently represented by incumbent Ann-Margaret Ferrante, a Democrat from Gloucester who has held the seat since 2008 and most recently won reelection in 2024 with 67% of the vote against an unenrolled candidate."
+description: "The Fifth Essex State Representative District covers Gloucester, Rockport, Essex and Manchester-by-the-Sea on the North Shore. Andrew Francis Robert Tarr (D-Gloucester) first won the seat in a March 2026 special election and was re-elected in November 2026 with 64% of the vote."
 open-graph:
   image: "fifth-essex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2026-03-31 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

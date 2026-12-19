@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Sixth Hampden"
 title: "Massachusetts Sixth Hampden State Representative District"
-description: "The Massachusetts Sixth Hampden State Representative District includes portions of Agawam, Chicopee, West Springfield, and Westfield, with a population of approximately 43,764. The current incumbent is Democratic Representative Michael J. Finn of West Springfield, who has held the seat since 2010 and has run unopposed in most recent elections."
+description: "The Sixth Hampden State Representative District covers West Springfield and parts of Chicopee, Westfield and Agawam. Michael J. Finn (D-West Springfield) first won the seat in 2010 and was re-elected without opposition in 2026."
 open-graph:
   image: "sixth-hampden.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Seventh Essex"
 title: "Massachusetts Seventh Essex State Representative District"
-description: "The Massachusetts Seventh Essex State Representative District comprises the city of Salem, with a population of approximately 44,000. Democratic incumbent Manny Cruz currently represents the district, having been elected in 2022 after Paul F. Tucker's tenure from 2014-2022."
+description: "The Seventh Essex State Representative District covers all of Salem and is held by Manny Cruz (D-Salem), who first won the seat in 2022 and was re-elected without opposition in 2026. The district has about 44,000 residents in 8.4 square miles."
 open-graph:
   image: "seventh-essex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

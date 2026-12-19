@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Ninth Hampden"
 title: "Massachusetts Ninth Hampden State Representative District"
-description: "The Massachusetts Ninth Hampden State Representative District is located entirely within Springfield, comprising various precincts across the city. The current incumbent is Orlando Ramos, a Democrat from Springfield, who has held the seat since 2020 and was most recently reelected in 2022 with 100% of the vote."
+description: "The Ninth Hampden State Representative District covers parts of Springfield. Orlando Ramos (D-Springfield) first won the seat in 2020 and was re-elected without opposition in 2026."
 open-graph:
   image: "ninth-hampden.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

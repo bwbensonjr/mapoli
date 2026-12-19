@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "First Bristol and Plymouth"
 title: "Massachusetts First Bristol and Plymouth State Senate District"
-description: "The Massachusetts First Bristol and Plymouth State Senate District encompasses Fall River, Freetown, Lakeville, Rochester, Somerset, Swansea, and Westport, covering 237 square miles with a population of 171,292. The current incumbent is Democratic State Senator Michael J. Rodrigues of Westport, who has represented the district since 2010 and ran unopposed in the 2024 election."
+description: "The First Bristol and Plymouth State Senate District covers Fall River, Somerset, Swansea, Westport, Freetown, Lakeville and Rochester. Michael J. Rodrigues (D-Westport) first won the seat in 2010 and was re-elected in 2026 with 58% of the vote."
 open-graph:
   image: "first-bristol-and-plymouth.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

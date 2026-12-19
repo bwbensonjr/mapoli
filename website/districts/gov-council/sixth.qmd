@@ -9,7 +9,7 @@ params:
   office_name: "Governor's Council"
   district_name: "Sixth"
 title: "Massachusetts Sixth Governor's Council District"
-description: "The Massachusetts Sixth Governor's Council District covers several municipalities including Boston, Cambridge, Chelsea, Everett, and other communities in eastern Massachusetts. The district has a population of 899,584. The current incumbent is Terrence W. Kennedy (D-Lynnfield), who has held the seat since 2010 and has been re-elected multiple times, often running unopposed."
+description: "The Sixth Governor's Council District spans 20 municipalities, including Somerville, Lynn, Malden, Everett and parts of Boston and Cambridge. Terrence W. Kennedy (D-Lynnfield) first won the seat in 2010 and was re-elected unopposed in 2026."
 open-graph:
   image: "sixth.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

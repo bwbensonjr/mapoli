@@ -9,7 +9,7 @@ params:
   office_name: "U.S. House"
   district_name: "Fourth"
 title: "Massachusetts Fourth U.S. House District"
-description: "The Massachusetts Fourth U.S. House District is currently represented by Democratic incumbent Jake Auchincloss of Newton, who has held the seat since 2021. The district covers 710 square miles in eastern Massachusetts, including portions of Norfolk, Bristol, and Middlesex counties, with a population of approximately 778,000 residents."
+description: "Massachusetts' Fourth Congressional District, held by Jake Auchincloss (D-Newton), who first won the seat in 2020, spans 35 municipalities, including Newton, Fall River, Brookline, Taunton and Attleboro. Auchincloss was re-elected in 2026 with 67% of the vote."
 open-graph:
   image: "fourth.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

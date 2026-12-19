@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Second Essex"
 title: "Massachusetts Second Essex State Representative District"
-description: "The Second Essex State Representative District in Massachusetts is currently represented by Kristin E. Kassner, a Democrat from Hamilton, who won a close race in 2022 and was reelected in 2024. The district encompasses Georgetown, Hamilton, Ipswich, Newbury, Rowley, and part of Topsfield, covering 112 square miles with a population of 46,046."
+description: "The Second Essex State Representative District includes Ipswich, Georgetown, Hamilton, Newbury, Rowley and parts of Topsfield. Kristin E. Kassner (D-Hamilton) first won the seat in 2022 and was re-elected in 2026 with 59% of the vote."
 open-graph:
   image: "second-essex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

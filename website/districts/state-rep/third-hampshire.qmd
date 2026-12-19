@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Third Hampshire"
 title: "Massachusetts Third Hampshire State Representative District"
-description: "The Massachusetts Third Hampshire State Representative District encompasses Amherst and parts of Granby (precincts 1 and 2A), covering 42 square miles with a population of 36,357. The incumbent is Democrat Mindy Domb of Amherst, who has represented the district since winning election in 2018."
+description: "The Third Hampshire State Representative District includes Amherst and parts of Granby. Mindy Domb (D-Amherst) first won the seat in 2018 and was re-elected without opposition in 2026."
 open-graph:
   image: "third-hampshire.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

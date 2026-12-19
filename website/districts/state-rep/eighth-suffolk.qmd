@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Eighth Suffolk"
 title: "Massachusetts Eighth Suffolk State Representative District"
-description: "The Massachusetts Eighth Suffolk State Representative District is currently represented by Democratic incumbent Jay D. Livingstone of Boston, who has held the seat since winning a special election in 2013. The district is located entirely within Boston, covering portions of the city across 18 precincts. It is a compact urban district with an area of just 1 square mile and a population of 41,784."
+description: "The Eighth Suffolk State Representative District covers parts of Boston and is represented by Jay D. Livingstone (D-Boston), who first won the seat in a 2013 special election and was re-elected without opposition in 2026."
 open-graph:
   image: "eighth-suffolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

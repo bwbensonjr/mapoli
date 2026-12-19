@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Fourth Middlesex"
 title: "Massachusetts Fourth Middlesex State Representative District"
-description: "The Massachusetts Fourth Middlesex State Representative District is currently represented by incumbent Democratic Representative Danielle W. Gregoire of Marlborough. The district encompasses parts of Framingham and Marlborough, with a population of approximately 42,327 people."
+description: "The Fourth Middlesex State Representative District covers parts of Marlborough and Framingham. Danielle W. Gregoire (D-Marlborough) was re-elected without opposition in 2026."
 open-graph:
   image: "fourth-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

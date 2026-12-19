@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "Cape and Islands"
 title: "Massachusetts Cape and Islands State Senate District"
-description: "The Massachusetts Cape and Islands State Senate District covers the Cape Cod region, Martha's Vineyard, and Nantucket, spanning 19 towns with a total population of 169,739 across 407 square miles. The current incumbent is Julian Andre Cyr, a Democrat from Provincetown who has represented the district since 2017 and was most recently reelected in 2024."
+description: "The Cape and Islands State Senate District covers 19 municipalities on Cape Cod and the islands, including Barnstable, Yarmouth, Dennis, Harwich and Nantucket. Julian Andre Cyr (D-Provincetown) first won the seat in 2016 and was re-elected unopposed in 2026."
 open-graph:
   image: "cape-and-islands.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

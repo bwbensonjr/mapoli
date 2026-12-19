@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Thirtieth Middlesex"
 title: "Massachusetts Thirtieth Middlesex State Representative District"
-description: "Massachusetts Thirtieth Middlesex State Representative District is currently represented by Richard M. Haggerty (Democrat) from Woburn. The district encompasses parts of Reading (precincts 2-6) and Woburn (multiple precincts), covering an area of 13 square miles with a population of approximately 46,920."
+description: "The Thirtieth Middlesex State Representative District covers parts of Woburn and Reading. Richard M. Haggerty (D-Woburn) first won the seat in 2018 and was re-elected without opposition in 2026."
 open-graph:
   image: "thirtieth-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

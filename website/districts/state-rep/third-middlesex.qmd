@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Third Middlesex"
 title: "Massachusetts Third Middlesex State Representative District"
-description: "The Massachusetts Third Middlesex State Representative District is currently represented by incumbent Democrat Kate Hogan of Stow, who has held the seat since 2008. The district encompasses the towns of Bolton, Hudson, Maynard, and Stow in Middlesex County."
+description: "The Third Middlesex State Representative District covers Hudson, Maynard, Stow and Bolton. Kate Hogan (D-Stow), who first won the seat in 2008, was re-elected without opposition in 2026."
 open-graph:
   image: "third-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

@@ -9,7 +9,7 @@ params:
   office_name: "Governor's Council"
   district_name: "Fifth"
 title: "Massachusetts Fifth Governor's Council District"
-description: "The Massachusetts Fifth Governor's Council District covers northeast Massachusetts including cities like Lawrence, Lowell, Salem, and Gloucester, spanning 35 municipalities with a population of 864,180. The current incumbent is Eunice Delice Zeigler (D-Methuen), who won the 2024 election with 47% of the vote against Republican Anne Manning-Martin (41%) and independent Jody Elliott (12%). The district has predominantly elected Democratic representatives since at least 1992."
+description: "The Fifth Governor's Council District covers 36 municipalities in northeastern Massachusetts, including Lowell, Haverhill, Lawrence, Peabody, Methuen and Salem. Eunice Delice Zeigler (D-Methuen) first won the seat in 2024 and was re-elected in 2026 with 65% of the vote."
 open-graph:
   image: "fifth.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Fifth Suffolk"
 title: "Massachusetts Fifth Suffolk State Representative District"
-description: "The Fifth Suffolk State Representative District is located in Boston, encompassing parts of neighborhoods including Dorchester and Roxbury. The district is currently represented by Democratic incumbent Christopher J. Worrell of Boston, who was first elected in 2022. The district is majority-minority with 92% of residents identifying as non-white, particularly Black (48%) and Hispanic (29%) populations."
+description: "The Fifth Suffolk State Representative District covers part of Boston and is held by Christopher J. Worrell (D-Boston), who first won the seat in 2022 and was re-elected without opposition in 2026. The district is home to about 44,000 people in 2.6 square miles."
 open-graph:
   image: "fifth-suffolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

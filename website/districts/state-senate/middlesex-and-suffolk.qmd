@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "Middlesex and Suffolk"
 title: "Massachusetts Middlesex and Suffolk State Senate District"
-description: "The Massachusetts Middlesex and Suffolk State Senate District is represented by incumbent Sal N. DiDomenico (D-Everett), who has won his elections with 100% of the vote since at least 2012. The district covers parts of Boston and Cambridge, as well as Chelsea and Everett, with a diverse population that is 56% minority residents."
+description: "The Middlesex and Suffolk State Senate District includes Everett, Chelsea and parts of Cambridge and Boston. Sal N. DiDomenico (D-Everett) first won the seat in 2012 and was re-elected without opposition in 2026."
 open-graph:
   image: "middlesex-and-suffolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

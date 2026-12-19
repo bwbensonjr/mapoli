@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Fifteenth Essex"
 title: "Massachusetts Fifteenth Essex State Representative District"
-description: "The Massachusetts Fifteenth Essex State Representative District is represented by Ryan M. Hamilton (D-Methuen), who has won uncontested races in 2022 and 2024. The district covers parts of Haverhill and Methuen, with a population of 46,016 that is 70% white and 30% minority."
+description: "The Fifteenth Essex State Representative District includes parts of Haverhill and Methuen. Ryan M. Hamilton (D-Methuen) first won the seat in 2022 and was re-elected in 2026 with 62% of the vote."
 open-graph:
   image: "fifteenth-essex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

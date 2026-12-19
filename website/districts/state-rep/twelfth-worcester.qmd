@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Twelfth Worcester"
 title: "Massachusetts Twelfth Worcester State Representative District"
-description: "The 12th Worcester State Representative District in Massachusetts is currently represented by Democratic incumbent Meghan Kilcoyne of Clinton. The district encompasses Berlin, Boylston, Clinton, Lancaster, Sterling, and part of Northborough, covering a mostly white, suburban/rural area in central Massachusetts."
+description: "The Twelfth Worcester State Representative District includes Clinton, Lancaster, Sterling, Berlin, Boylston and parts of Northborough. Meghan Kilcoyne (D-Clinton) first won the seat in 2020 and was re-elected in 2026 with 63% of the vote."
 open-graph:
   image: "twelfth-worcester.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

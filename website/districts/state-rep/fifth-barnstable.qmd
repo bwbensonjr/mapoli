@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Fifth Barnstable"
 title: "Massachusetts Fifth Barnstable State Representative District"
-description: "The Massachusetts Fifth Barnstable State Representative District covers portions of Barnstable, Bourne, and Sandwich with a population of 41,150. The district is currently represented by Republican incumbent Steven G. Xiarhos of Barnstable, who won reelection in 2024 with 61% of the vote against Democratic challenger Owen G. Fletcher."
+description: "The Fifth Barnstable State Representative District covers Sandwich and parts of Bourne and Barnstable. Steven G. Xiarhos (R-Barnstable) first won the seat in 2020 and was re-elected without opposition in 2026."
 open-graph:
   image: "fifth-barnstable.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

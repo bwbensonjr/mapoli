@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Seventeenth Worcester"
 title: "Massachusetts Seventeenth Worcester State Representative District"
-description: "The 17th Worcester State Representative District in Massachusetts includes parts of Leicester and Worcester. It is currently represented by Democrat David Henry Argosky LeBoeuf from Worcester, who has held the seat since 2018 and ran unopposed in the 2024 election."
+description: "The Seventeenth Worcester State Representative District covers parts of Worcester and Leicester. David Henry Argosky LeBoeuf (D-Worcester) first won the seat in 2018 and was re-elected without opposition in 2026."
 open-graph:
   image: "seventeenth-worcester.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

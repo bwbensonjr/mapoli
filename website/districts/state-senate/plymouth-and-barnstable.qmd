@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "Plymouth and Barnstable"
 title: "Massachusetts Plymouth and Barnstable State Senate District"
-description: "The Massachusetts Plymouth and Barnstable State Senate District covers towns including Bourne, Falmouth, Kingston, Mashpee, Pembroke, Plymouth, Plympton, and Sandwich. The district is currently represented by Democrat Susan Lynn Moran of Falmouth, who won her seat in the 2022 election with 56% of the vote."
+description: "The Plymouth and Barnstable State Senate District covers Plymouth, Falmouth, Bourne, Pembroke, Sandwich, Mashpee, Kingston and Plympton. Dylan A. Fernandes (D-Falmouth) first won the seat in 2024 and was re-elected in 2026 with 60% of the vote."
 open-graph:
   image: "plymouth-and-barnstable.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

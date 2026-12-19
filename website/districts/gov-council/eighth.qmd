@@ -9,7 +9,7 @@ params:
   office_name: "Governor's Council"
   district_name: "Eighth"
 title: "Massachusetts Eighth Governor's Council District"
-description: "The Massachusetts Eighth Governor's Council District is currently represented by incumbent Tara J. Jacobs (D-North Adams) who was first elected in 2022. The district covers a large portion of western Massachusetts, including 103 cities and towns with a total population of approximately 828,000 people."
+description: "The Eighth Governor's Council District covers 102 municipalities, including Springfield, Chicopee, Pittsfield, Westfield, Northampton and Holyoke. Tara J. Jacobs (D-North Adams) first won the seat in 2022 and was re-elected without opposition in 2026."
 open-graph:
   image: "eighth.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

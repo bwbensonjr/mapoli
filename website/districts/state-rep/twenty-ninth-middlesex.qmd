@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Twenty-Ninth Middlesex"
 title: "Massachusetts Twenty-Ninth Middlesex State Representative District"
-description: "The Massachusetts Twenty-Ninth Middlesex State Representative District is currently represented by incumbent Democrat Steven C. Owens of Watertown. The district encompasses parts of Cambridge (8 precincts) and all of Watertown (8 precincts), covering approximately 5 square miles with a population of 43,429."
+description: "The Twenty-Ninth Middlesex State Representative District covers parts of Cambridge and Watertown. Steven C. Owens (D-Watertown) first won the seat in 2020 and was re-elected without opposition in 2026."
 open-graph:
   image: "twenty-ninth-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

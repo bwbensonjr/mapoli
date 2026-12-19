@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Sixth Suffolk"
 title: "Massachusetts Sixth Suffolk State Representative District"
-description: "The Massachusetts Sixth Suffolk State Representative District is located in Boston and is currently represented by Democratic incumbent Russell E. Holmes. The district is predominantly minority (91%) with a significant Black population (57%) and has been consistently held by Democratic representatives who have run unopposed in elections since 2010."
+description: "The Sixth Suffolk State Representative District covers part of Boston and is held by Russell E. Holmes (D-Boston), who first won the seat in 2010 and was re-elected unopposed in 2026. The district has a partisan lean of D+39."
 open-graph:
   image: "sixth-suffolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

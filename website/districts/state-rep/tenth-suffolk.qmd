@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Tenth Suffolk"
 title: "Massachusetts Tenth Suffolk State Representative District"
-description: "The Tenth Suffolk State Representative District in Massachusetts encompasses parts of Boston and Brookline, covering about 8 square miles. The current incumbent is William Macgregor (D-Boston), who won a special election in 2023 and was re-elected in 2024. Previously, the district was represented by Edward Coppinger from 2010 to 2022."
+description: "The Tenth Suffolk State Representative District covers parts of Boston and Brookline. William MacGregor (D-Boston) was re-elected in 2026 with 91% of the vote."
 open-graph:
   image: "tenth-suffolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

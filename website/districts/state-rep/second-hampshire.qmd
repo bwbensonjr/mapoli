@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Second Hampshire"
 title: "Massachusetts Second Hampshire State Representative District"
-description: "The Massachusetts Second Hampshire State Representative District includes Easthampton, parts of Granby, Hadley, and South Hadley, with a population of 41,674. The current incumbent is Democrat Homar Gomez of Easthampton, who will represent the district following the 2024 election."
+description: "The Second Hampshire State Representative District includes Easthampton, South Hadley, Hadley and parts of Granby. Homar Gomez (D-Easthampton) first won the seat in 2024 and was re-elected without opposition in 2026."
 open-graph:
   image: "second-hampshire.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

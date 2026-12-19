@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Thirteenth Worcester"
 title: "Massachusetts Thirteenth Worcester State Representative District"
-description: "The Thirteenth Worcester State Representative District is located entirely in Worcester, Massachusetts, covering 13 precincts within the city. The district is currently represented by incumbent John J. Mahoney, Jr. (D-Worcester), who has held the seat since 2010 and has run unopposed in most recent elections."
+description: "The Thirteenth Worcester State Representative District covers part of Worcester and is held by John J. Mahoney, Jr. (D-Worcester), who first won the seat in 2010 and was re-elected without opposition in 2026."
 open-graph:
   image: "thirteenth-worcester.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

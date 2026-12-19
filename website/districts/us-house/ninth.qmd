@@ -9,7 +9,7 @@ params:
   office_name: "U.S. House"
   district_name: "Ninth"
 title: "Massachusetts Ninth U.S. House District"
-description: "The Massachusetts Ninth U.S. House District is currently represented by Democratic incumbent Bill Keating of Bourne, who won re-election in 2024 with 57% of the vote. The district covers southeastern Massachusetts, including Cape Cod, the Islands (Martha's Vineyard and Nantucket), and portions of the South Shore and South Coast, encompassing numerous towns from New Bedford to Provincetown."
+description: "Massachusetts' Ninth Congressional District covers 49 municipalities, including New Bedford, Plymouth, Barnstable, Dartmouth, the rest of Cape Cod and the Islands, and parts of Raynham. Bill Keating (D-Bourne) first won the seat in 2012 and was re-elected in 2026 with 61% of the vote."
 open-graph:
   image: "ninth.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

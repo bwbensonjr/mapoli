@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Eighth Plymouth"
 title: "Massachusetts Eighth Plymouth State Representative District"
-description: "The Massachusetts Eighth Plymouth State Representative District is currently represented by Democrat Dennis C. Gallagher of Bridgewater, who won the seat in the 2024 election with 51% of the vote over Republican Sandra Wright. The district encompasses parts of Bridgewater and Raynham, with a population of approximately 44,000 residents."
+description: "The Eighth Plymouth State Representative District covers Bridgewater and Raynham. Dennis C. Gallagher (D-Bridgewater) first won the seat in 2024 and was re-elected in 2026 with 55% of the vote."
 open-graph:
   image: "eighth-plymouth.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

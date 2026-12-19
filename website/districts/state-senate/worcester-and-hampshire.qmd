@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "Worcester and Hampshire"
 title: "Massachusetts Worcester and Hampshire State Senate District"
-description: "This state senate district, currently represented by Peter J. Durant (R-Spencer) who won the seat in a 2023 special election, covers approximately 617 square miles of central Massachusetts. The district includes 21 municipalities, primarily rural and suburban towns in Worcester and Hampshire counties, along with several precincts in the city of Worcester."
+description: "The Worcester and Hampshire State Senate District spans 22 municipalities, including Gardner, Holden, Westminster, Leicester, Spencer and parts of Worcester. Peter J. Durant (R-Spencer) first won the seat in a 2023 special election and was re-elected in 2026 with 54% of the vote."
 open-graph:
   image: "worcester-and-hampshire.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Twelfth Essex"
 title: "Massachusetts Twelfth Essex State Representative District"
-description: "The Massachusetts Twelfth Essex State Representative District covers Peabody (all 15 precincts) with a population of 44,442. The current incumbent is Thomas P. Walsh, a Democrat from Peabody, who has represented the district since 2016 and previously served from 1990-1994."
+description: "The Twelfth Essex State Representative District covers parts of Peabody, with about 45,000 residents. Thomas P. Walsh (D-Peabody), who first won the seat in 2016, was re-elected without opposition in 2026."
 open-graph:
   image: "twelfth-essex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

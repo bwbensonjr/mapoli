@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "Second Bristol and Plymouth"
 title: "Massachusetts Second Bristol and Plymouth State Senate District"
-description: "The Massachusetts Second Bristol and Plymouth State Senate District is represented by long-serving Democratic incumbent Mark C. Montigny of New Bedford. The district encompasses parts of southeastern Massachusetts including Acushnet, Dartmouth, Fairhaven, Mattapoisett, and New Bedford."
+description: "The Second Bristol and Plymouth State Senate District includes New Bedford, Dartmouth, Fairhaven, Acushnet and Mattapoisett. Mark C. Montigny (D-New Bedford), who first won the seat in 2002, was re-elected in 2026 with 64% of the vote."
 open-graph:
   image: "second-bristol-and-plymouth.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

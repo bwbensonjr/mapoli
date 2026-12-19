@@ -9,7 +9,7 @@ params:
   office_name: "U.S. House"
   district_name: "Third"
 title: "Massachusetts Third U.S. House District"
-description: "The Massachusetts Third U.S. House District is represented by incumbent Lori Loureiro Trahan, a Democrat from Westford. The district covers portions of northeastern Massachusetts including parts of Middlesex, Worcester, and Essex counties, encompassing communities such as Acton, Lowell, Fitchburg, and portions of Billerica and Groton."
+description: "Massachusetts' Third Congressional District covers 35 municipalities, including Lowell, Haverhill, Lawrence, Methuen, Marlborough, Fitchburg and parts of Billerica and Westminster. Lori Loureiro Trahan (D-Westford) first won the seat in 2018 and was re-elected in 2026 with 67% of the vote."
 open-graph:
   image: "third.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

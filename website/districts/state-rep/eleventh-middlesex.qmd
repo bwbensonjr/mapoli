@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Eleventh Middlesex"
 title: "Massachusetts Eleventh Middlesex State Representative District"
-description: "This district is located entirely in Newton, Massachusetts, covering 16 precincts within the city. The current representative is Amy Mah Sangiolo (D-Newton), who won the most recent election in November 2024 with 81% of the vote against Republican challenger Vladislav S. Yanovsky. Prior to Sangiolo, Kay S. Khan (D-Newton) represented the district for many years, often running unopposed."
+description: "The Eleventh Middlesex State Representative District covers parts of Newton. Amy Mah Sangiolo (D-Newton) first won the seat in 2024 and was re-elected without opposition in 2026."
 open-graph:
   image: "eleventh-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

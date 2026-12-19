@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Eighth Norfolk"
 title: "Massachusetts Eighth Norfolk State Representative District"
-description: "The Eighth Norfolk State Representative District in Massachusetts is currently represented by Democrat Ted Philips of Sharon. The district covers portions of Mansfield, Sharon, Stoughton, and Walpole with a population of approximately 43,000 residents."
+description: "The Eighth Norfolk State Representative District includes Sharon and parts of Stoughton, Walpole and Mansfield. Ted Philips (D-Sharon) first won the seat in 2020 and was re-elected unopposed in 2026."
 open-graph:
   image: "eighth-norfolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

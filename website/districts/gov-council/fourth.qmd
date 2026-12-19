@@ -9,7 +9,7 @@ params:
   office_name: "Governor's Council"
   district_name: "Fourth"
 title: "Massachusetts Fourth Governor's Council District"
-description: "The Massachusetts Fourth Governor's Council District covers parts of Boston and several surrounding communities including Quincy, Weymouth, Braintree, and other towns in Norfolk and Plymouth counties. The district has a population of 884,687 and is currently represented by Democrat Christopher A. Iannella, Jr. of Boston, who has held the seat since at least the early 1990s and has frequently run unopposed in elections."
+description: "The Fourth Governor's Council District is held by Christopher A. Iannella, Jr. (D-Boston), who first won the seat in 1992 and was re-elected unopposed in 2026. The district spans 19 municipalities, including Quincy, Weymouth, Walpole, Norwood and parts of Boston and Braintree."
 open-graph:
   image: "fourth.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "Third Essex"
 title: "Massachusetts Third Essex State Senate District"
-description: "The Massachusetts Third Essex State Senate District is currently represented by Democrat Brendan Peter Crighton of Lynn, who has held the seat since winning a special election in 2018 and has run unopposed in most elections. The district includes Lynn, Lynnfield, Marblehead, Nahant, Saugus, and Swampscott, covering 42 square miles with a population of 179,487."
+description: "The Third Essex State Senate District includes Lynn, Saugus, Marblehead, Swampscott, Lynnfield and Nahant. Brendan P. Crighton (D-Lynn) first won the seat in a 2018 special election and was re-elected without opposition in 2026."
 open-graph:
   image: "third-essex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

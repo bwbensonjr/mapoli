@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Thirteenth Essex"
 title: "Massachusetts Thirteenth Essex State Representative District"
-description: "The Thirteenth Essex State Representative District in Massachusetts covers parts of Danvers, Middleton, Peabody, Topsfield, and Wenham, spanning 30 square miles with a population of 44,833. The district is predominantly white (88%) with a 4% poverty rate and 36% college-educated population. It is currently represented by Democratic incumbent Sally P. Kerans of Danvers, who reclaimed the seat in 2020 after previously serving in the early 1990s."
+description: "The Thirteenth Essex State Representative District includes Danvers and parts of Peabody, Middleton, Topsfield and Wenham. Sally P. Kerans (D-Danvers) first won the seat in 2020 and was re-elected without opposition in 2026."
 open-graph:
   image: "thirteenth-essex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

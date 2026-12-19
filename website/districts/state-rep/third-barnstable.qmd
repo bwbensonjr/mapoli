@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Third Barnstable"
 title: "Massachusetts Third Barnstable State Representative District"
-description: "The Massachusetts Third Barnstable State Representative District covers parts of Bourne and Falmouth, as well as Mashpee, with a total population of 44,429. The district is currently represented by Republican David T. Vieira of Falmouth, who has held the seat since defeating Democrat Matthew Patrick in 2010 and most recently won reelection in 2024."
+description: "The Third Barnstable State Representative District covers Mashpee and parts of Falmouth and Bourne on Cape Cod. Jack Peter Richardson (D-Falmouth) won the seat in November 2026 with 52% of the vote."
 open-graph:
   image: "third-barnstable.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

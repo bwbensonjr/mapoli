@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "First Essex"
 title: "Massachusetts First Essex State Representative District"
-description: "The Massachusetts First Essex State Representative District is currently represented by Dawne Frances Shand, a Democrat from Newburyport who was elected in 2022 and is running unopposed in 2024. The district includes parts of Amesbury along with the full municipalities of Merrimac, Newburyport, and Salisbury in northeastern Massachusetts."
+description: "The First Essex State Representative District includes Newburyport, Salisbury, Merrimac and parts of Amesbury. Dawne F. Shand (D-Newburyport) first won the seat in 2022 and was re-elected unopposed in 2026."
 open-graph:
   image: "first-essex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

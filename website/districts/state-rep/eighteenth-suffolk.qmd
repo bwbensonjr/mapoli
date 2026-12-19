@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Eighteenth Suffolk"
 title: "Massachusetts Eighteenth Suffolk State Representative District"
-description: "The Massachusetts Eighteenth Suffolk State Representative District is currently represented by Democratic incumbent Michael J. Moran of Boston. The district includes portions of Boston and Cambridge, covering approximately 3 square miles with a population of 38,620 residents."
+description: "The Eighteenth Suffolk State Representative District covers parts of Boston and Cambridge. Michael J. Moran (D-Boston) first won the seat in 2005 and was re-elected without opposition in 2026."
 open-graph:
   image: "eighteenth-suffolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

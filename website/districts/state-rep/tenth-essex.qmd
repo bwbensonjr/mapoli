@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Tenth Essex"
 title: "Massachusetts Tenth Essex State Representative District"
-description: "The Massachusetts Tenth Essex State Representative District is located entirely within the city of Lynn and is currently represented by incumbent State Representative Daniel H. Cahill (D-Lynn). Representative Cahill has run unopposed in every election since he first won the seat in a special election in 2016."
+description: "The Tenth Essex State Representative District covers parts of Lynn. Daniel H. Cahill (D-Lynn) first won the seat in 2016 and was re-elected without opposition in 2026."
 open-graph:
   image: "tenth-essex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

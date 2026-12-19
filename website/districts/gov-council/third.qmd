@@ -9,7 +9,7 @@ params:
   office_name: "Governor's Council"
   district_name: "Third"
 title: "Massachusetts Third Governor's Council District"
-description: "The Massachusetts Third Governor's Council District covers portions of greater Boston, including parts of Boston, Cambridge, Watertown, and surrounding suburbs. The district has been represented by Democrat Marilyn Petitto Devaney of Watertown for many years, but in the upcoming 2024 election, Democrat Mara Dolan of Concord is slated to take the position."
+description: "The Third Governor's Council District spans 31 municipalities, including Newton, Waltham, Arlington, Brookline and parts of Boston and Cambridge. Mara Dolan (D-Concord) first won the seat in 2024 and was re-elected without opposition in 2026."
 open-graph:
   image: "third.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "Bristol and Norfolk"
 title: "Massachusetts Bristol and Norfolk State Senate District"
-description: "The Massachusetts Bristol and Norfolk State Senate District is currently represented by Democratic incumbent Paul R. Feeney from Foxborough. The district covers parts of southeastern Massachusetts including Attleboro, Canton, Foxborough, Mansfield, North Attleborough, Norton, and Sharon."
+description: "The Bristol and Norfolk State Senate District includes Attleboro, Mansfield, North Attleborough, Canton, Foxborough, Norton and Sharon. Paul R. Feeney (D-Foxborough) first won the seat in a 2017 special election and was re-elected without opposition in 2026."
 open-graph:
   image: "bristol-and-norfolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

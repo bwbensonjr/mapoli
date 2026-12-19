@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Ninth Worcester"
 title: "Massachusetts Ninth Worcester State Representative District"
-description: "The Ninth Worcester State Representative District is currently represented by Republican incumbent David Kent Muradian, Jr. of Grafton. The district encompasses the towns of Grafton, Northbridge, and Upton in central Massachusetts, covering 63 square miles with a population of 44,010."
+description: "The Ninth Worcester State Representative District covers Grafton, Northbridge and Upton. David K. Muradian Jr (R-Grafton) first won the seat in 2014 and was re-elected without opposition in 2026."
 open-graph:
   image: "ninth-worcester.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

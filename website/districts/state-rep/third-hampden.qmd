@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Third Hampden"
 title: "Massachusetts Third Hampden State Representative District"
-description: "The Massachusetts Third Hampden State Representative District is currently represented by incumbent Republican Nicholas A. Boldyga of Southwick. The district covers parts of Agawam and several small towns in western Massachusetts, with a predominantly white (90%) population of about 43,842 residents."
+description: "The Third Hampden State Representative District covers Southwick, Blandford, Chester, Granville, Huntington, Middlefield, Montgomery, Russell, Tolland and parts of Agawam in western Massachusetts. Nicholas A. Boldyga (R-Southwick) first won the seat in 2010 and was re-elected in 2026 with 54% of the vote in a three-way race."
 open-graph:
   image: "third-hampden.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

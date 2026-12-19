@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Eleventh Suffolk"
 title: "Massachusetts Eleventh Suffolk State Representative District"
-description: "The Massachusetts Eleventh Suffolk State Representative District covers parts of Chelsea and Everett, with a diverse population that is predominantly Hispanic (65%). The current incumbent is Democratic Representative Judith A. Garcia of Chelsea, who was first elected in 2022, winning with 73% of the vote against Republican Todd B. Taylor."
+description: "The Eleventh Suffolk State Representative District covers Chelsea and parts of Everett, and Judith A. Garcia (D-Chelsea) first won the seat in 2022. She was re-elected without opposition in 2026."
 open-graph:
   image: "eleventh-suffolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

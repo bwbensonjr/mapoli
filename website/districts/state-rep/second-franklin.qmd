@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Second Franklin"
 title: "Massachusetts Second Franklin State Representative District"
-description: "The Massachusetts Second Franklin State Representative District is currently represented by Susannah M. Whipps, an Independent from Athol who has held the seat since 2015. The district encompasses parts of central/north-central Massachusetts including the towns of Athol, Erving, Gill, parts of Greenfield, Northfield, Orange, Phillipston, Royalston, Warwick, and a precinct of Winchendon."
+description: "The Second Franklin State Representative District covers 10 municipalities, including Athol, Orange and parts of Greenfield and Winchendon. Susannah M. Whipps (U-Athol) first won the seat in 2014 and was re-elected without opposition in 2026."
 open-graph:
   image: "second-franklin.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

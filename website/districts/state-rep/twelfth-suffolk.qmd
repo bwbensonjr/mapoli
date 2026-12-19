@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Twelfth Suffolk"
 title: "Massachusetts Twelfth Suffolk State Representative District"
-description: "The Massachusetts Twelfth Suffolk State Representative District is currently represented by Democrat Brandy Fluker Oakley of Boston who has held the seat since 2020. The district encompasses parts of Boston and Milton, with a predominantly minority population (83%) that includes portions of the Dorchester, Mattapan, and Hyde Park neighborhoods."
+description: "The Twelfth Suffolk State Representative District includes parts of Boston and Milton. Brandy Fluker Oakley (D-Boston) first won the seat in 2020 and was re-elected without opposition in 2026."
 open-graph:
   image: "twelfth-suffolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

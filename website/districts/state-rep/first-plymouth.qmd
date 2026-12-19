@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "First Plymouth"
 title: "Massachusetts First Plymouth State Representative District"
-description: "The Massachusetts First Plymouth State Representative District is represented by incumbent Michelle L. Badger (Democrat) who won the most recent election in 2024. The district is located in Plymouth, encompassing 13 precincts in the town, with a predominantly white population (91%) and covers approximately 93 square miles."
+description: "The First Plymouth State Representative District covers parts of Plymouth and is represented by Michelle L. Badger (D-Plymouth), who first won the seat in 2024 and was re-elected in 2026 with 60% of the vote."
 open-graph:
   image: "first-plymouth.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Second Middlesex"
 title: "Massachusetts Second Middlesex State Representative District"
-description: "This state legislative district encompasses parts of Chelmsford and all of Littleton and Westford. It is currently represented by Democratic incumbent James Arciero of Westford, who has held the seat since 2008."
+description: "The Second Middlesex State Representative District covers Westford, Littleton and parts of Chelmsford. James Arciero (D-Westford) first won the seat in 2008 and was re-elected without opposition in 2026."
 open-graph:
   image: "second-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

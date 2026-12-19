@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "First Barnstable"
 title: "Massachusetts First Barnstable State Representative District"
-description: "The Massachusetts First Barnstable State Representative District encompasses the towns of Brewster and Dennis, along with precincts 1, 2, 3, 4, 7, and 8 of Yarmouth on Cape Cod. The current incumbent is Democrat Christopher Richard Flanagan of Dennis, who was first elected in 2022 and won re-election in 2024 with 57% of the vote."
+description: "The First Barnstable State Representative District covers Dennis, Brewster and parts of Yarmouth on Cape Cod. Christopher Lambton (D-Dennis) won the seat in November 2026 with 69% of the vote."
 open-graph:
   image: "first-barnstable.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

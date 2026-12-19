@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "Second Worcester"
 title: "Massachusetts Second Worcester State Senate District"
-description: "The Massachusetts Second Worcester State Senate District is currently represented by incumbent Democratic Senator Michael O. Moore from Millbury, who has held the seat since 2008 and has run unopposed in the last four elections. The district includes portions of Worcester and the towns of Auburn, Grafton, Millbury, Shrewsbury, and Westborough, with a population of approximately 167,287 residents."
+description: "The Second Worcester State Senate District includes Shrewsbury, Westborough, Auburn, Grafton, Millbury and parts of Worcester. Michael O. Moore (D-Millbury) first won the seat in 2008 and was re-elected without opposition in 2026."
 open-graph:
   image: "second-worcester.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

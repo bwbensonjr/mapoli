@@ -9,7 +9,7 @@ params:
   office_name: "U.S. House"
   district_name: "Seventh"
 title: "Massachusetts Seventh U.S. House District"
-description: "The Massachusetts Seventh U.S. House District is currently represented by Democratic incumbent Ayanna S. Pressley of Boston, who has held the seat since 2018. The district is a densely populated urban area covering parts of Boston, Cambridge, Chelsea, Everett, Milton, Randolph, and Somerville, with a diverse population that is 61% minority."
+description: "Massachusetts' Seventh Congressional District includes Somerville, Everett, Chelsea, Randolph and parts of Boston, Cambridge and Milton. Ayanna S. Pressley (D-Boston) first won the seat in 2018 and was re-elected unopposed in 2026."
 open-graph:
   image: "seventh.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

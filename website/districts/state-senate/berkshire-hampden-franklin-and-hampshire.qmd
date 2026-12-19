@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "Berkshire, Hampden, Franklin and Hampshire"
 title: "Massachusetts Berkshire, Hampden, Franklin and Hampshire State Senate District"
-description: "The Massachusetts Berkshire, Hampden, Franklin and Hampshire State Senate District encompasses 57 cities and towns covering 1,676 square miles in western Massachusetts. The incumbent is Democrat Paul W. Mark from Becket, who won reelection in 2024 with 71% of the vote against Republican challenger David A. Rosa."
+description: "The Berkshire, Hampden, Franklin and Hampshire State Senate District spans 57 western Massachusetts municipalities, including Pittsfield, North Adams, Adams and Great Barrington. Paul W. Mark (D-Becket) first won the seat in 2022 and was re-elected without opposition in 2026."
 open-graph:
   image: "berkshire-hampden-franklin-and-hampshire.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

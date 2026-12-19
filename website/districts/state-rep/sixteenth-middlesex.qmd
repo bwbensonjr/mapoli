@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Sixteenth Middlesex"
 title: "Massachusetts Sixteenth Middlesex State Representative District"
-description: "The Massachusetts Sixteenth Middlesex State Representative District covers parts of Chelmsford and Lowell, with a population of 43,352. The current incumbent is Democratic Representative Rodney M. Elliott of Lowell, who was elected in 2022 with 65% of the vote and is running unopposed in the 2024 election."
+description: "The Sixteenth Middlesex State Representative District covers parts of Lowell and Chelmsford. Lorena G. Betts (D-Chelmsford) won the seat in November 2026, defeating Karla J. Miller (R-Lowell) 68% to 32%."
 open-graph:
   image: "sixteenth-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```
