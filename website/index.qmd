@@ -22,19 +22,9 @@ legislative districts*
 - [Governor's Council Districts](districts/gov-council/)
 - [U.S. House Districts](districts/us-house/)
 
-## September Primaries
-
-The Massachusetts state primary is **`r PRIMARY_2026_DATE`**. Below is a count
-of the legislative districts with a contested primary — where more than one
-candidate of the same party is on the ballot.
-
-```{r}
-primary_2026_summary_table()
-```
-
-See the [September 2026 primary candidates](primaries-2026.html) page for the
-Democratic and Republican candidates in each of those districts, grouped by
-office, with incumbents and open seats marked.
+Every district page includes results from the November 3, 2026 general
+election. The candidates in the contested legislative primaries of September
+1, 2026 are kept on the [2026 primary candidates](primaries-2026.html) page.
 
 ## Fun Facts
 

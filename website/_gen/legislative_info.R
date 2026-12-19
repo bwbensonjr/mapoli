@@ -312,7 +312,7 @@ primary_2026_office_section <- function(office_name) {
     districts <- get_contested_primary_districts(primary_2026_candidates, office_name)
 
     if (length(districts) == 0) {
-        cat("No contested primaries for this office.\n\n")
+        cat("There were no contested primaries for this office.\n\n")
         return(invisible(NULL))
     }
 
@@ -330,7 +330,7 @@ primary_2026_office_section <- function(office_name) {
         }
         if (first(cands$incumbent_running) == 0) {
             notes <- c(notes, str_c(
-                "open seat — ", first(cands$incumbent_name), " not running"
+                "open seat — ", first(cands$incumbent_name), " did not run"
             ))
         }
         annotation <- if (length(notes) > 0) {
