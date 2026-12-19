@@ -56,7 +56,7 @@ democratic_margin <- function(percent_dem, percent_gop, percent_third_party, per
     if (is.na(percent_dem)) {
         -((percent_gop - max(percent_third_party,
                              percent_write_in,
-                             na.rm=TRUE) * 100))
+                             na.rm=TRUE)) * 100)
     } else {
         ((percent_dem - max(percent_gop,
                             percent_third_party,
