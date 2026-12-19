@@ -55,8 +55,8 @@ see on a district page (maps, tables, incumbent) is computed by R at Level 2.
 | 217 district pages | `website/districts/<office>/<district>.qmd` | `generate_pages.py` from `_gen/district_page.qmd` | Yes |
 | 4 office pages | `website/districts/<office>/index.qmd` | `generate_pages.py` from `_gen/office_page.qmd` | No |
 | District directory | `website/districts/index.qmd` | Hand-maintained | No |
-| Home page | `website/index.qmd` | Hand-maintained (includes the primary summary table) | No |
-| 2026 primaries | `website/primaries-2026.qmd` | Hand-maintained | No |
+| Home page | `website/index.qmd` | Hand-maintained | No |
+| 2026 primaries | `website/primaries-2026.qmd` | Hand-maintained; archived record of the September 1, 2026 primary | No |
 | About | `website/about.qmd` | Hand-maintained, no R code | n/a |
 
 Office slugs (directory names) are `state-rep`, `state-senate`, `gov-council`,
@@ -65,6 +65,14 @@ Office slugs (directory names) are `state-rep`, `state-senate`, `gov-council`,
 `barnstable-dukes-and-nantucket`). `generate_pages.py:district_slug()` and
 `R/district_utils.R:district_slug()` must agree, because the R side builds the
 links between pages.
+
+Directory index pages (`districts/index.qmd` and the four office
+`index.qmd` files) set an explicit trailing-slash `canonical-url`, e.g.
+`https://mapoli.us/districts/state-rep/`. Quarto's `canonical-url: true`
+would emit the URL without the slash, which GitHub Pages answers with a 301
+redirect and which would not match the sitemap. For office pages the value
+is filled by `generate_pages.py` (`SITE_URL`, which must match `site-url` in
+`_quarto.yml`).
 
 The set of files Quarto renders is listed explicitly under `project.render` in
 `website/_quarto.yml`. A new top-level page must be added there.
@@ -230,8 +238,8 @@ deployed it. Geometry is the exception: it comes from this repo's `gis/`.
 `district_map()`, `district_demographics()`, `district_precincts()`,
 `district_elections()`, `office_map()`, `office_table_political()`,
 `office_table_demographic()`, `office_district_links()`,
-`simple_office_table()`, and the `primary_2026_*` functions used by the home
-and primaries pages.
+`simple_office_table()`, and the `primary_2026_*` functions used by the
+primaries page.
 
 ### Side effect: social-card images
 
@@ -256,6 +264,30 @@ be run on its own:
 
 ```bash
 cd website && ./_fix_sitemap.sh ../docs
+```
+
+### URL check
+
+`website/_check_urls.py` (Python standard library only, no network) checks
+that the URLs the site advertises agree with each other and with the pages
+in `docs/`:
+
+- `docs/sitemap.xml` lists every published HTML page (excluding `site_libs/`
+  and `*_files/`) and nothing else
+- every sitemap URL is absolute on the site origin, appears once, and uses
+  the trailing-slash form for directory index pages
+- every `<link rel="canonical">` matches the page's sitemap URL
+- the origin agrees across `site-url` in `_quarto.yml`, `docs/CNAME`, and the
+  `Sitemap:` line in `robots.txt`
+- every `og:image` / `twitter:image` points to a file that exists in `docs/`
+
+Run it after any render that changes which pages exist or how they are
+linked, and always after a full refresh. It prints counts and exits 1 on any
+problem:
+
+```bash
+cd website
+python3 _check_urls.py            # or: make -f _Makefile check_urls
 ```
 
 ## Level 2.5: freeze
@@ -292,7 +324,7 @@ Consequences:
 
 ## The `_Makefile`
 
-`website/_Makefile` has three targets, written for two different working
+`website/_Makefile` has four targets, written for two different working
 directories:
 
 | Target | Command | Works from |
@@ -300,6 +332,7 @@ directories:
 | `generate_qmd_pages` | `uv run --project website python website/_gen/generate_pages.py` | repo root |
 | `render_html` | `find website/districts -name "*.qmd" -exec quarto render {} \;` | repo root |
 | `fix_sitemap` | `./_fix_sitemap.sh ../docs` | `website/` |
+| `check_urls` | `python3 _check_urls.py` | `website/` |
 
 So from the repo root: `make -f website/_Makefile generate_qmd_pages`. Note
 that `render_html` renders file by file, which bypasses freeze and
@@ -307,10 +340,99 @@ re-executes every district and office page.
 
 ## Workflows
 
+### Regenerate summaries after an election
+
+After a general election (or any event that changes many officeholders),
+regenerate every district's short description with Claude using
+`website/_gen/generate_summaries.py`. It builds a fact sheet per district
+from the published ma-election-db data (officeholder, election history, PVI,
+demographics, municipalities), so it needs no rendered pages. Results go to
+`website/_gen/summaries/<effective-date>/`:
+
+| File | Contents |
+|---|---|
+| `inputs.jsonl` | the fact sheet sent for each district |
+| `summaries.csv` | `office, district, effective_date, summary`, ready to append |
+| `validation.csv` | automated check results per district, with a `resolved` column for the reviewer |
+
+Credentials: run `ant auth login` (or set `ANTHROPIC_API_KEY`). The model,
+effort level, and prompt are constants at the top of the script.
+
+To use Claude on Amazon Bedrock instead, add `--provider bedrock` to `run`,
+with `--aws-profile <profile>` (run `aws sso login --profile <profile>`
+first for an SSO profile). It calls the `bedrock-runtime` endpoint with the
+US inference profile `us.anthropic.claude-opus-5-5`, so the role needs
+`bedrock:InvokeModel` and model access to Claude Opus 5.5 in the Bedrock
+console. Bedrock has no Message Batches, so the
+requests go out individually, `--workers` at a time (default 4), at Bedrock
+prices. A credential or permission error stops the run on the first request
+instead of failing all 217.
+
+**1. Check the fact sheets** (no API calls):
+
+```bash
+uv run --project website python website/_gen/generate_summaries.py build --show 3
+```
+
+**2. Generate.** One Message Batch for all 217 districts (half the price of
+individual requests; usually done within an hour). Try a sample first with
+`--only`, which takes `office-slug/district-slug` and can repeat:
+
+```bash
+uv run --project website python website/_gen/generate_summaries.py run \
+    --only state-rep/eighteenth-essex --only us-house/sixth
+uv run --project website python website/_gen/generate_summaries.py run
+
+# Same, on Bedrock
+uv run --project website python website/_gen/generate_summaries.py run \
+    --provider bedrock --aws-profile genai-dev --only us-house/sixth
+```
+
+A district whose request errors or is declined is listed at the end and the
+command exits 1; rerun just those with `--only`. Later runs merge into the
+same `summaries.csv`.
+
+**3. Review.** Read `summaries.csv`. `validation.csv` flags a row when the
+summary is over 500 characters or more than two sentences, contains markup
+or line breaks, omits the officeholder's last name, mentions the previous
+officeholder, or uses a number not in the fact sheet (percentages within
+one point and other quantities within 2% count as supported). Every seat
+that changed hands in the latest election is always flagged so it gets read
+in full. Fix a summary by editing `summaries.csv` or rerunning the district,
+then recheck, and mark each flagged row as reviewed by putting `yes` in its
+`resolved` column:
+
+```bash
+uv run --project website python website/_gen/generate_summaries.py validate
+```
+
+Editing a summary clears its `resolved` mark, so recheck after the last edit.
+
+**4. Append to ma-election-db.** Refuses to run while a flagged row is
+unresolved, while `validation.csv` is out of date, if the row count does not
+match the districts, or if a district already has a row for this date:
+
+```bash
+uv run --project website python website/_gen/generate_summaries.py append \
+    --to ../ma-election-db/data/district_summaries.csv
+```
+
+All subcommands take `--effective-date` (default: today); use the same value
+for every step. It must be on or before the date the pages are regenerated.
+The summaries are worded to stay true across swearing-in ("won the seat in
+November 2026"), so the date can be any day after the election.
+
+**5. Publish and refresh.** Commit and push `data/district_summaries.csv` in
+ma-election-db, wait for its GitHub Pages deploy, confirm the published file
+has the new date, then follow [Refresh the site](#refresh-the-site-after-a-dataset-wide-update).
+Commit the `website/_gen/summaries/<effective-date>/` folder in mapoli as the
+record of what was generated and reviewed.
+
 ### Change one district's short description
 
-The short description ("summary") lives in **ma-election-db**, not here, so
-this spans both repos.
+For a correction to one district, edit the data directly rather than
+regenerating. The short description ("summary") lives in **ma-election-db**,
+not here, so this spans both repos.
 
 **1. Edit the summary in ma-election-db.** The source of truth is
 `data/district_summaries.csv` in the sibling `ma-election-db` checkout, keyed
@@ -398,8 +520,8 @@ templates' R chunks) rather than in data keys, the fingerprints will not
 move; delete `website/_freeze/districts` and run `quarto render` to
 re-execute every district page.
 
-Before committing, spot-check a few changed pages in `docs/` and confirm
-`docs/sitemap.xml` was rewritten by the post-render script.
+Before committing, run the URL check (`python3 _check_urls.py` from
+`website/`) and spot-check a few changed pages in `docs/`.
 
 ## Known issues and gotchas
 
@@ -409,10 +531,11 @@ Before committing, spot-check a few changed pages in `docs/` and confirm
   use that file. (This happened when ma-election-db moved `primary_2026/` to
   `ap_results/primary_2026/` in November 2026.) A quick check that a path is
   live: `curl -sI <MA_ELECTION_DB_URL><path> | head -1`.
-- **The 2026 primary content is time-bound.** The home page section and
-  `primaries-2026.qmd` describe the September 1, 2026 primary, which is past.
-  They need a decision (remove, archive, or replace with general results)
-  as part of the next refresh.
+- **Time-bound content.** Pages about a specific election go stale once it
+  passes. After the September 1, 2026 primary, the home page section was
+  removed and `primaries-2026.qmd` was kept as a past-tense record. Check the
+  home page for similar content (including the officeholders named under
+  "Fun Facts") after each election.
 - **Freeze vs. per-file rendering.** `make render_html` and the older advice
   to `find ... -exec quarto render` re-execute every page; use a plain
   `quarto render` to get the benefit of the fingerprints.
