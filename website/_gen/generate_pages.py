@@ -7,6 +7,11 @@ from pyprojroot import here
 # Published ma-election-db dataset (same source the R loaders read).
 MA_ELECTION_DB_URL = "https://bwbensonjr.github.io/ma-election-db/data/"
 
+# Site origin, matching site-url in website/_quarto.yml. Used for explicit
+# canonical URLs on directory index pages: Quarto's `canonical-url: true`
+# omits the trailing slash, which GitHub Pages answers with a 301 redirect.
+SITE_URL = "https://mapoli.us"
+
 # District-name normalization, ported from R/district_utils.R::fix_district().
 # Replacements are applied in order as plain-substring substitutions, so the
 # two-digit ordinals must precede the single-digit ones (e.g. "10" before "1").
@@ -196,6 +201,7 @@ def generate_office_page(office_name):
     file_contents = template_str % {
         "office_name": office_name,
         "description": OFFICE_DESCRIPTION[office_name],
+        "canonical_url": f"{SITE_URL}/districts/{OFFICE_SLUG[office_name]}/",
     }
     with open(output_file, "w") as f:
         f.write(file_contents)
