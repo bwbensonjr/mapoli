@@ -13,7 +13,7 @@ open-graph:
   image: "statewide-map.png"
 twitter-card:
   image: "statewide-map.png"
-canonical-url: true
+canonical-url: "https://mapoli.us/districts/gov-council/"
 ---
 
 ```{r}

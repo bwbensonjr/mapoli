@@ -343,11 +343,13 @@ uv run python generate_pages.py
 - `website/_quarto.yml`: Main website configuration (render list, `output-dir: ../docs`, freeze, post-render sitemap fix)
 - `website/_Makefile`: Makefile for website generation workflow
 - `website/_fix_sitemap.sh`: Post-render cleanup of `docs/sitemap.xml`
+- `website/_check_urls.py`: Offline check that sitemap, canonical URLs, robots.txt, CNAME, and social images agree with `docs/`
+- `website/_gen/generate_summaries.py`: Generates per-district summaries with Claude (Message Batches, or direct requests on Amazon Bedrock) from published ma-election-db data, validates them (`summary_checks.py`), and appends reviewed rows to ma-election-db's `district_summaries.csv`; tests in `website/_gen/tests/`
 - `website/_gen/generate_pages.py`: Python script that creates .qmd files from templates, reading the published ma-election-db
 - `website/_gen/district_page.qmd`: Template for individual district pages
 - `website/_gen/office_page.qmd`: Template for office summary pages
 - `website/_gen/legislative_info.R`: Website-specific gt tables and tmap maps (uses shared R modules)
-- `website/primaries-2026.qmd`: Hand-maintained page listing contested September 1, 2026 primaries by office and district (not template-generated)
+- `website/primaries-2026.qmd`: Hand-maintained, archived record of the contested September 1, 2026 primaries by office and district (not template-generated; linked from a one-line note on the home page)
 
 ### Data Processing
 - `districts/generate_pages.py`: Legacy district page generation logic (not used by the website)

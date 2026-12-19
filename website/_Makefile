@@ -8,3 +8,5 @@ render_html:
 fix_sitemap:
 	./_fix_sitemap.sh ../docs
 
+check_urls:
+	python3 _check_urls.py
