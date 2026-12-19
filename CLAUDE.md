@@ -246,60 +246,45 @@ print(brookline_districts)
 
 ### Website Generation
 
-The website generation process uses templates in `website/_gen/` and a Makefile-based workflow:
+**Read `website/_gen/README.md` before changing or running site generation.**
+It is the full reference: page inventory, the data fingerprint, freeze
+behavior, `here()` roots, workflows, and known issues.
 
-From the `website/` directory:
+In short, there are two levels:
+
+1. **Level 1, `website/_gen/generate_pages.py`** (Python, run from the repo
+   root) fills `%(name)s` placeholders in `website/_gen/district_page.qmd` and
+   `office_page.qmd` and writes 217 thin district `.qmd` files plus 4 office
+   `index.qmd` files under `website/districts/`. The district universe,
+   summaries, and a per-district data fingerprint come from the **published**
+   ma-election-db over HTTP, not from local CSVs.
+2. **Level 2, `quarto render`** (run from `website/`) executes each page's R
+   chunks, which source `website/_gen/legislative_info.R` and load all data
+   from the published ma-election-db (geometry from local `gis/geojson/`).
+   Output goes to `docs/`.
+
 ```bash
-# Generate all .qmd files from templates (creates district and office pages)
-make -f _Makefile generate_qmd_pages
+# From the repo root: regenerate .qmd files (all, one office, or one district)
+uv run --project website python website/_gen/generate_pages.py
+uv run --project website python website/_gen/generate_pages.py \
+    --office "State Senate" --district "First Middlesex"
 
-# Render all generated .qmd files to HTML
-make -f _Makefile render_html
+# From website/: full-project render (freeze re-executes only changed .qmd files)
+cd website && quarto render
 
-# Or render entire website with Quarto (includes both generation and rendering)
-quarto render
-
-# Render specific pages
-quarto render index.qmd
-quarto render districts/state-rep/
+# From website/: render one page (always re-executes, ignores freeze)
+quarto render districts/state-senate/first-middlesex.qmd
 ```
 
-#### Website Generation Architecture
+Freeze (`execute: freeze: auto`) applies only to a full-project `quarto
+render`; rendering a single file or a subdirectory always re-executes. Office,
+directory, home, and primaries pages have no data fingerprint and must be
+rendered explicitly after a data change. `website/_Makefile` targets mix
+working directories (`generate_qmd_pages` and `render_html` expect the repo
+root) and `render_html` renders file by file, bypassing freeze.
 
-The website uses a two-step template-based generation process:
-
-1. **Template Processing** (`website/_gen/`):
-   - `generate_pages.py`: Python script that creates .qmd files from templates
-   - `district_page.qmd`: Template for individual district pages
-   - `office_page.qmd`: Template for office summary pages  
-   - `legislative_info.R`: R functions for maps, tables, and data processing
-
-2. **Quarto Rendering**: Converts generated .qmd files to final HTML pages
-
-#### Template System
-
-- Templates use Python string formatting (`%(variable_name)s`) for parameter substitution
-- `generate_pages.py` reads district data from `districts/ma_leg_dists_w_summary.csv`
-- Each district gets its own .qmd file with populated parameters (office, district name, description, etc.)
-- Office pages are generated for each legislative office type (State Rep, State Senate, etc.)
-
-### District Page Generation
-From the `districts/` directory:
-```bash
-# Generate all district pages
-python generate_pages.py
-
-# Generate pages for specific office
-python generate_pages.py --office "State Representative"
-
-# Generate single district page
-python generate_pages.py --office "State Senate" --district "First Middlesex"
-
-# Generate office summary pages using Makefile
-make office_summaries
-make state_rep_summary
-make state_senate_summary
-```
+The `districts/` directory's `generate_pages.py` and
+`ma_leg_dists_w_summary.csv` are legacy and not used by the website.
 
 ### Data Processing
 From the `demographics/` directory:
@@ -330,11 +315,12 @@ uv run python generate_pages.py
 ### R Dependencies
 - Uses `renv` for package management at the **project root**
 - Restore packages with `renv::restore()` from the project root
+- `website/.Rprofile` activates the same renv library for Quarto renders, which start R in `website/` (see `website/_gen/README.md`, "R environment")
 - Key packages: tidyverse, sf, tmap, gt, quarto, tidycensus, tigris, here
 
 ### Python Dependencies
-- Defined in `districts/pyproject.toml`
-- Key packages: pandas, langchain, html2text
+- Website generation: `website/pyproject.toml` (pandas, pyprojroot); run with `uv run --project website`
+- Legacy `districts/`: `districts/pyproject.toml` (pandas, langchain, html2text)
 
 ### External Data Sources
 - Census data via R census APIs
@@ -353,29 +339,31 @@ uv run python generate_pages.py
 - `R/geo_utils.R`: Compass direction abbreviation utilities
 
 ### Website Generation
-- `website/_quarto.yml`: Main website configuration
+- `website/_gen/README.md`: Full reference for the site generation process
+- `website/_quarto.yml`: Main website configuration (render list, `output-dir: ../docs`, freeze, post-render sitemap fix)
 - `website/_Makefile`: Makefile for website generation workflow
-- `website/_gen/generate_pages.py`: Python script that creates .qmd files from templates
+- `website/_fix_sitemap.sh`: Post-render cleanup of `docs/sitemap.xml`
+- `website/_gen/generate_pages.py`: Python script that creates .qmd files from templates, reading the published ma-election-db
 - `website/_gen/district_page.qmd`: Template for individual district pages
 - `website/_gen/office_page.qmd`: Template for office summary pages
 - `website/_gen/legislative_info.R`: Website-specific gt tables and tmap maps (uses shared R modules)
 - `website/primaries-2026.qmd`: Hand-maintained page listing contested September 1, 2026 primaries by office and district (not template-generated)
 
 ### Data Processing
-- `districts/generate_pages.py`: Legacy district page generation logic (districts version)
-- `districts/ma_leg_dists_w_summary.csv`: District data with summaries used by website generation
+- `districts/generate_pages.py`: Legacy district page generation logic (not used by the website)
+- `districts/ma_leg_dists_w_summary.csv`: Legacy district summaries (superseded by ma-election-db `district_summaries.csv`)
 - `pvi/ma_legislative_district_pvi_2024.csv`: Current district PVI data
 - `pvi/ma_pvi_2024.R`: PVI calculation script (uses shared R modules)
 - `pvi/ma_pvi_maps.R`: Precinct-level PVI mapping functions
 
 ## Development Workflow
 
-1. Update underlying data in respective directories (`demographics/`, `pvi/`, `results/`)
-2. Generate district summaries and ensure `districts/ma_leg_dists_w_summary.csv` is current
-3. Generate website pages using template system from `website/`:
-   - Run `make -f _Makefile generate_qmd_pages` to create .qmd files from templates
-   - Run `make -f _Makefile render_html` to render HTML, or use `quarto render` for full site
+1. Update data in ma-election-db (elections, PVI, demographics, `data/district_summaries.csv`), then push it and wait for its GitHub Pages deploy; mapoli reads the published copy
+2. From the repo root, regenerate `.qmd` files: `uv run --project website python website/_gen/generate_pages.py`
+3. From `website/`, run `quarto render`, then explicitly render the pages without fingerprints (home, primaries, district directory, office index pages)
 4. Final output appears in `docs/` directory for GitHub Pages hosting
+
+See `website/_gen/README.md` for details and known issues.
 
 ### Code Organization
 
@@ -395,4 +383,4 @@ No formal test suite exists. Quality control relies on:
 - District names must be consistently formatted across all data sources
 - The system processes 160 State Rep + 40 State Senate + 9 U.S. House + 8 Governor's Council = 217 total districts
 - Geographic data uses Massachusetts State Plane coordinate system
-- Website uses freeze mode in Quarto to cache expensive computations
+- Website uses freeze mode in Quarto to cache expensive computations; it only takes effect on a full-project `quarto render`

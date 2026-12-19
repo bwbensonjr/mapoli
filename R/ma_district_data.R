@@ -97,7 +97,7 @@ load_primary_2026_candidates <- function() {
     pvi <- load_district_pvi()
     legislative_offices <- unique(pvi$office)
 
-    read_db_csv("primary_2026/ma_primary_2026_candidates.csv.gz") |>
+    read_db_csv("ap_results/primary_2026/ma_primary_2026_candidates.csv.gz") |>
         filter(office %in% legislative_offices) |>
         mutate(district = fix_district(district))
 }
