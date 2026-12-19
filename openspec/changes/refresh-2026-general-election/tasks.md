@@ -27,13 +27,13 @@
 - [x] 4.5 Implement `--append-to <path>` (design Decision 2): refuse when `validation.csv` has unresolved flags or a row duplicates an existing `(office, district, effective_date)`. Verify with tests against a temporary copy of `district_summaries.csv`
 - [x] 4.6 Run a sample of about ten districts (several of the 24 changed seats, at least one from each office, one long multi-county name) and tune the system prompt and effort level until every sample passes validation and reads correctly; verify by reviewing the sample `summaries.csv` and keeping the final prompt in the script
 - [x] 4.7 Document the summary workflow in `website/_gen/README.md` (generate, review, append, publish, regenerate pages), replacing the manual-edit-only section where it overlaps; verify the documented commands match the script's `--help`
-- [ ] 4.8 Commit groups 1-4 as code commits, open a PR, and verify it is merged before any step in group 6 writes `docs/`
+- [x] 4.8 Commit groups 1-4 as code commits, open a PR, and verify it is merged before any step in group 6 writes `docs/`
 
 ## 5. Generate, review, and publish the 2026 summaries
 
-- [ ] 5.1 Run the full batch for all 217 districts; verify `summaries.csv` has 217 unique rows and the run exits 0 (rerun failed districts with `--only` until it does)
-- [ ] 5.2 Review every summary, resolving each flagged row in `validation.csv` by accepting, editing, or rerunning, with all 24 changed seats read in full; verify `validation.csv` has no unresolved flags
-- [ ] 5.3 Commit `website/_gen/summaries/<effective_date>/` (inputs, summaries, validation) in mapoli and verify the files are tracked
+- [x] 5.1 Run the full batch for all 217 districts; verify `summaries.csv` has 217 unique rows and the run exits 0 (rerun failed districts with `--only` until it does)
+- [x] 5.2 Review every summary, resolving each flagged row in `validation.csv` by accepting, editing, or rerunning, with all 24 changed seats read in full; verify `validation.csv` has no unresolved flags
+- [x] 5.3 Commit `website/_gen/summaries/<effective_date>/` (inputs, summaries, validation) in mapoli and verify the files are tracked
 - [ ] 5.4 In the ma-election-db checkout, run `--append-to ../ma-election-db/data/district_summaries.csv`, then commit and push there; verify `git diff` in ma-election-db shows only 217 added rows with the new `effective_date` and no changed 2023 rows
 - [ ] 5.5 Wait for the ma-election-db GitHub Pages deploy and verify the published `district_summaries.csv` contains 434 rows and the new `effective_date`
 
