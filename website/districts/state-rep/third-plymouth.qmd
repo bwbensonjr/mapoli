@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Third Plymouth"
 title: "Massachusetts Third Plymouth State Representative District"
-description: "The Massachusetts Third Plymouth State Representative District includes the towns of Cohasset, Hingham, and Hull. The current incumbent is Joan Meschino (D-Hull), who has represented the district since 2016 and has run unopposed in the last three election cycles (2020, 2022, and 2024)."
+description: "The Third Plymouth State Representative District covers Hingham, Cohasset and Hull. Joan Meschino (D-Hull) first won the seat in 2016 and was re-elected without opposition in 2026."
 open-graph:
   image: "third-plymouth.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

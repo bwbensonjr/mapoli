@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Twentieth Middlesex"
 title: "Massachusetts Twentieth Middlesex State Representative District"
-description: "The Massachusetts Twentieth Middlesex State Representative District is currently represented by incumbent Republican Bradley H. Jones, Jr. of North Reading, who has held the seat continuously since at least 2002. The district includes parts of Lynnfield, Middleton, North Reading, and Reading, covering an area of 41 square miles with a population of approximately 44,611."
+description: "The Twentieth Middlesex State Representative District includes Lynnfield, North Reading and parts of Reading and Middleton. Joseph Markey (D-Lynnfield) won the seat in November 2026, defeating Trevor David Currier (R-Middleton) 56% to 44%."
 open-graph:
   image: "twentieth-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

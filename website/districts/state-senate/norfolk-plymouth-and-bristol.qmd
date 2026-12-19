@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "Norfolk, Plymouth and Bristol"
 title: "Massachusetts Norfolk, Plymouth and Bristol State Senate District"
-description: "This is a Massachusetts state senate district with an incumbent Democrat, William J. Driscoll, Jr. of Milton (who appears to be replacing Walter F. Timilty, Jr.). The district includes parts of Braintree and Randolph, as well as the towns of Bridgewater, Easton, Milton, Stoughton, and West Bridgewater, covering an area of 120 square miles with a population of 166,202."
+description: "The Norfolk, Plymouth and Bristol State Senate District includes Stoughton, Milton, Bridgewater, Easton, West Bridgewater and parts of Braintree and Randolph. William J. Driscoll, Jr (D-Milton) first won the seat in 2024 and was re-elected without opposition in 2026."
 open-graph:
   image: "norfolk-plymouth-and-bristol.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

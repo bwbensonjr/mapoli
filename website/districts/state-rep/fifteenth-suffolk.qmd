@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Fifteenth Suffolk"
 title: "Massachusetts Fifteenth Suffolk State Representative District"
-description: "The Massachusetts Fifteenth Suffolk State Representative District is a legislative district located in Boston, covering 19 precincts across multiple Boston neighborhoods. The current incumbent is Democratic Representative Samantha Montaño of Boston, who has served since 2022 after winning uncontested elections in both 2022 and 2024."
+description: "The Fifteenth Suffolk State Representative District covers part of Boston and is held by Samantha Montaño (D-Boston), who first won the seat in 2022 and was re-elected unopposed in 2026. It has a partisan lean of D+42 and about 45,000 residents."
 open-graph:
   image: "fifteenth-suffolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

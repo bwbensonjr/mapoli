@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Sixth Middlesex"
 title: "Massachusetts Sixth Middlesex State Representative District"
-description: "The Massachusetts Sixth Middlesex State Representative District encompasses Framingham with a diverse population of 40,033 residents. The current incumbent is Democrat Priscila S. Sousa from Framingham, who won reelection in 2022 and 2024 with 100% of the vote."
+description: "The Sixth Middlesex State Representative District covers parts of Framingham. Priscila S. Sousa (D-Framingham) first won the seat in 2022 and was re-elected unopposed in 2026."
 open-graph:
   image: "sixth-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

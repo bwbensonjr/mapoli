@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Second Norfolk"
 title: "Massachusetts Second Norfolk State Representative District"
-description: "The Massachusetts Second Norfolk State Representative District is located entirely within the city of Quincy, encompassing 14 precincts. The district is currently represented by Democratic incumbent Tackey Chan, who has held the seat since 2010 and won reelection in 2024 with 70% of the vote."
+description: "The Second Norfolk State Representative District, covering parts of Quincy, is held by Tackey Chan (D-Quincy), who first won the seat in 2010 and was re-elected in 2026 with 73% of the vote."
 open-graph:
   image: "second-norfolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

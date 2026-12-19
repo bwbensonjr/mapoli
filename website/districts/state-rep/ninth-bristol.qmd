@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Ninth Bristol"
 title: "Massachusetts Ninth Bristol State Representative District"
-description: "The Massachusetts Ninth Bristol State Representative District encompasses parts of Dartmouth and New Bedford, with a population of 41,194. The district is currently represented by incumbent Christopher M. Markey, a Democrat from Dartmouth, who has held the seat since 2010 and has run unopposed in most recent elections."
+description: "The Ninth Bristol State Representative District covers Dartmouth and parts of New Bedford. Edward M. Pacheco (D-Dartmouth) won the seat in November 2026 with 56% of the vote."
 open-graph:
   image: "ninth-bristol.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

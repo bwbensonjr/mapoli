@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Seventeenth Essex"
 title: "Massachusetts Seventeenth Essex State Representative District"
-description: "The 17th Essex State Representative District in Massachusetts includes parts of Andover and Lawrence. It has been represented by incumbent Democratic Representative Frank A. Moran of Lawrence since 2012, who has run unopposed in the last several elections."
+description: "The Seventeenth Essex State Representative District includes parts of Lawrence and Andover. It is represented by Frank A. Moran (D-Lawrence), who first won the seat in 2012 and was re-elected without opposition in 2026."
 open-graph:
   image: "seventeenth-essex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Fifth Worcester"
 title: "Massachusetts Fifth Worcester State Representative District"
-description: "The Fifth Worcester State Representative District is currently represented by Republican Donald R. Berthiaume, Jr. of Spencer, who has held the seat since 2014. The district encompasses several rural towns in central Massachusetts, including Barre, Brookfield, East Brookfield, Hardwick, Hubbardston, parts of Leicester and Spencer, New Braintree, North Brookfield, Oakham, part of Ware, and West Brookfield."
+description: "The Fifth Worcester State Representative District covers 12 central Massachusetts towns, including Barre, North Brookfield, Brookfield and parts of Spencer, Leicester and Ware. Donald R. Berthiaume Jr. (R-Spencer) first won the seat in 2014 and was re-elected without opposition in 2026."
 open-graph:
   image: "fifth-worcester.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

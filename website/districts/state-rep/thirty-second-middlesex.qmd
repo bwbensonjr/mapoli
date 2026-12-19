@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Thirty-Second Middlesex"
 title: "Massachusetts Thirty-Second Middlesex State Representative District"
-description: "The Massachusetts Thirty-Second Middlesex State Representative District covers parts of Malden, all of Melrose, and precincts 4, 5, and 6 in Wakefield. The district is currently represented by Democratic incumbent Kate Lipper-Garabedian of Melrose, who has held the seat since winning a special election in March 2020."
+description: "The Thirty-Second Middlesex State Representative District covers Melrose and parts of Wakefield and Malden. Leila Bhatti Migliorelli (D-Melrose) won the seat in November 2026, running unopposed, in a district with a partisan lean of D+20."
 open-graph:
   image: "thirty-second-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

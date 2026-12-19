@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Thirty-Fourth Middlesex"
 title: "Massachusetts Thirty-Fourth Middlesex State Representative District"
-description: "The Massachusetts Thirty-Fourth Middlesex State Representative District is represented by incumbent Democrat Christine P. Barber of Somerville, who has served the district since 2014. The district includes parts of Medford and Somerville in the eastern part of the state."
+description: "The Thirty-Fourth Middlesex State Representative District covers parts of Somerville and Medford. Will Mbah (D-Somerville) won the seat in November 2026, running unopposed in a district with a partisan lean of D+32."
 open-graph:
   image: "thirty-fourth-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

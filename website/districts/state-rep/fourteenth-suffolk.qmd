@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Fourteenth Suffolk"
 title: "Massachusetts Fourteenth Suffolk State Representative District"
-description: "The Massachusetts Fourteenth Suffolk State Representative District is currently represented by Rob Consalvo (D-Boston), who has held the seat since 2020. The district is located entirely within Boston and has a diverse population that is predominantly minority (67%), with significant Black (37%) and Hispanic (24%) communities."
+description: "The Fourteenth Suffolk State Representative District covers parts of Boston and is held by Rob Consalvo (D-Boston), who first won the seat in 2020 and was re-elected without opposition in 2026."
 open-graph:
   image: "fourteenth-suffolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

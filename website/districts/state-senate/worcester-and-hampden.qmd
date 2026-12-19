@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "Worcester and Hampden"
 title: "Massachusetts Worcester and Hampden State Senate District"
-description: "This is a Massachusetts state senate district covering multiple towns in central Massachusetts, including Blackstone, Charlton, Dudley, and several others. The current incumbent is Ryan C. Fattman, a Republican from Sutton who won reelection in 2024 with 66% of the vote against Democratic challenger Anthony Allard."
+description: "The Worcester and Hampden State Senate District covers 19 municipalities, including Webster, Southbridge, Northbridge, Charlton, Uxbridge and Oxford. Ryan C. Fattman (R-Sutton) first won the seat in 2022 and was re-elected unopposed in 2026."
 open-graph:
   image: "worcester-and-hampden.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

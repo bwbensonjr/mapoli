@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Twelfth Bristol"
 title: "Massachusetts Twelfth Bristol State Representative District"
-description: "The Massachusetts Twelfth Bristol State Representative District covers Berkley, Lakeville, parts of Middleborough (precincts 2, 4, 5, 7), and parts of Taunton (precincts 3-A, 3-B, 4-A, 4-B). The current incumbent is Norman J. Orrall, a Republican from Lakeville, who has held the seat since winning election in 2018."
+description: "The Twelfth Bristol State Representative District includes Lakeville, Berkley and parts of Middleborough and Taunton. Norman J. Orrall (R-Lakeville) first won the seat in 2018 and was re-elected without opposition in 2026."
 open-graph:
   image: "twelfth-bristol.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

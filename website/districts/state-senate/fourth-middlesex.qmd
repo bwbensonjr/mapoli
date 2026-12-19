@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "Fourth Middlesex"
 title: "Massachusetts Fourth Middlesex State Senate District"
-description: "The Massachusetts Fourth Middlesex State Senate District is currently represented by incumbent Democrat Cindy F. Friedman of Arlington, who has held the seat since winning a special election in 2017. The district encompasses Arlington, Billerica, Burlington, parts of Lexington (precincts 1, 2, 4, 5, 6, 7), and Woburn."
+description: "The Fourth Middlesex State Senate District covers Arlington, Woburn, Billerica, Burlington and parts of Lexington. Cindy F. Friedman (D-Arlington) first won the seat in a 2017 special election and was re-elected without opposition in 2026."
 open-graph:
   image: "fourth-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

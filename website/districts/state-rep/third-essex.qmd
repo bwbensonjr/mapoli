@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Third Essex"
 title: "Massachusetts Third Essex State Representative District"
-description: "The Third Essex State Representative District in Massachusetts is represented by Democratic incumbent Andres X. Vargas from Haverhill. The district encompasses 18 precincts in Haverhill and has a population of approximately 46,201 residents."
+description: "The Third Essex State Representative District covers parts of Haverhill. Andres X. Vargas (D-Haverhill) first won the seat in a 2017 special election and was re-elected without opposition in 2026."
 open-graph:
   image: "third-essex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

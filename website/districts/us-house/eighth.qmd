@@ -9,7 +9,7 @@ params:
   office_name: "U.S. House"
   district_name: "Eighth"
 title: "Massachusetts Eighth U.S. House District"
-description: "This district, which includes parts of Boston and several towns south of the city, has been represented by incumbent Democratic Representative Stephen F. Lynch of Boston since 2013. It covers portions of Boston and surrounding communities including Quincy, Brockton, and other municipalities in eastern Massachusetts."
+description: "Massachusetts' Eighth Congressional District spans 21 municipalities, including Quincy, Brockton, Weymouth and parts of Boston. Stephen F. Lynch (D-Boston) first won the seat in 2012 and was re-elected in 2026 with 70% of the vote."
 open-graph:
   image: "eighth.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

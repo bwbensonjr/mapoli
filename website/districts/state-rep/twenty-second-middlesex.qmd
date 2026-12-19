@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Twenty-Second Middlesex"
 title: "Massachusetts Twenty-Second Middlesex State Representative District"
-description: "This district covers the town of Billerica and is currently represented by Republican incumbent Marc T. Lombardo, who has held the seat since 2010 and won his most recent election in 2022 with 54% of the vote against Democratic challenger Teresa Nicole English."
+description: "The Twenty-Second Middlesex State Representative District covers the town of Billerica. Daniel Ronald Darris-O'Connor (D-Billerica) won the seat in November 2026 with 51% of the vote."
 open-graph:
   image: "twenty-second-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

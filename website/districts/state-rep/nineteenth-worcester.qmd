@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Nineteenth Worcester"
 title: "Massachusetts Nineteenth Worcester State Representative District"
-description: "The Nineteenth Worcester State Representative District is currently represented by Kate Donaghue (D-Westborough), who won reelection in 2024 with 78% of the vote. The district includes portions of Framingham, Northborough, Southborough, and Westborough, covering 47 square miles with a population of 41,148."
+description: "The Nineteenth Worcester State Representative District includes Southborough and parts of Westborough, Northborough and Framingham. Kate Donaghue (D-Westborough) first won the seat in 2022 and was re-elected without opposition in 2026."
 open-graph:
   image: "nineteenth-worcester.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

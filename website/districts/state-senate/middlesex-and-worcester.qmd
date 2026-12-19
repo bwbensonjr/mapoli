@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "Middlesex and Worcester"
 title: "Massachusetts Middlesex and Worcester State Senate District"
-description: "The Middlesex and Worcester State Senate District in Massachusetts is currently represented by Democratic incumbent James B. Eldridge from Marlborough, who has held the seat since 2008. The district encompasses several towns in eastern Massachusetts including Acton, Ayer, Boxborough, Harvard, Hudson, Littleton, Marlborough, Maynard, Southborough, Stow, Sudbury, and Wayland."
+description: "The Middlesex and Worcester State Senate District covers 12 municipalities, including Marlborough, Acton, Hudson and Sudbury. James B. Eldridge (D-Marlborough) first won the seat in 2008 and was re-elected in 2026 with 74% of the vote."
 open-graph:
   image: "middlesex-and-worcester.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Thirty-Seventh Middlesex"
 title: "Massachusetts Thirty-Seventh Middlesex State Representative District"
-description: "The Thirty-Seventh Middlesex State Representative District in Massachusetts is currently represented by Democrat Danillo A. Sena of Acton. The district includes portions of Acton, as well as Ayer, Boxborough, part of Groton, Harvard, and Shirley, covering an area of 86 square miles in north-central Massachusetts."
+description: "The Thirty-Seventh Middlesex State Representative District includes Ayer, Boxborough, Harvard, Shirley and parts of Acton and Groton. Danillo A. Sena (D-Acton) first won the seat in 2020 and was re-elected without opposition in 2026."
 open-graph:
   image: "thirty-seventh-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

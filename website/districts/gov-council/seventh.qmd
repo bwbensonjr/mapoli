@@ -9,7 +9,7 @@ params:
   office_name: "Governor's Council"
   district_name: "Seventh"
 title: "Massachusetts Seventh Governor's Council District"
-description: "The Massachusetts Seventh Governor's Council District is currently represented by Democrat Paul M. DePalo of Worcester, who won the seat in 2020 and was reelected in 2022 and 2024. The district covers a large portion of central Massachusetts, including Worcester and numerous surrounding communities, with a population of about 857,000 people."
+description: "The Seventh Governor's Council District covers 61 municipalities, including Worcester, Leominster, Fitchburg and Shrewsbury. Paul M. DePalo (D-Worcester) first won the seat in 2020 and was re-elected in 2026 with 62% of the vote."
 open-graph:
   image: "seventh.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

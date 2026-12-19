@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Fourth Bristol"
 title: "Massachusetts Fourth Bristol State Representative District"
-description: "The Massachusetts Fourth Bristol State Representative District covers Norton (precincts 1, 2), Rehoboth, Seekonk, and Swansea (precincts 4, 5), with a predominantly white (91%) population of 41,529. The incumbent is Republican Steven S. Howitt of Seekonk, who has represented the district since 2010 when he defeated Democrat Steven J. D'Amico."
+description: "The Fourth Bristol State Representative District includes Rehoboth, Seekonk and parts of Norton and Swansea, and is held by Steven S. Howitt (R-Seekonk), who first won the seat in 2010 and was re-elected without opposition in 2026."
 open-graph:
   image: "fourth-bristol.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

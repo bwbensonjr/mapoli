@@ -9,8 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Twenty-Eighth Middlesex"
 title: "Massachusetts Twenty-Eighth Middlesex State Representative District"
-description: "The Twenty-Eighth Middlesex State Representative District is located entirely within the city of Everett, Massachusetts. The current incumbent is Democratic State Representative Joseph W. McGonagle, Jr. of Everett, who has represented the district since 2014.
-"
+description: "The Twenty-Eighth Middlesex State Representative District covers parts of Everett. Joseph W. McGonagle, Jr (D-Everett) first won the seat in 2014 and was re-elected without opposition in 2026."
 open-graph:
   image: "twenty-eighth-middlesex.png"
 twitter-card:
@@ -18,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Tenth Bristol"
 title: "Massachusetts Tenth Bristol State Representative District"
-description: "The Massachusetts Tenth Bristol State Representative District is located in southeastern Massachusetts, encompassing all of Fairhaven, Marion, and Mattapoisett, as well as portions of Acushnet, New Bedford, and Rochester. The current representative is Democrat Mark David Sylvia of Fairhaven, who won the seat in the 2024 election with 53% of the vote against Republican Joseph M. Pires."
+description: "The Tenth Bristol State Representative District includes Fairhaven, Mattapoisett, Marion, Rochester and parts of New Bedford and Acushnet. Mark David Sylvia (D-Fairhaven) first won the seat in 2024 and was re-elected in 2026 with 60% of the vote."
 open-graph:
   image: "tenth-bristol.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

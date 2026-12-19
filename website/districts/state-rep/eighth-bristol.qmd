@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Eighth Bristol"
 title: "Massachusetts Eighth Bristol State Representative District"
-description: "The Eighth Bristol State Representative District is located in southeastern Massachusetts and includes portions of Acushnet, Fall River, Freetown, New Bedford, and Westport. The district has a population of 44,541 and is predominantly white (88%). Steven J. Ouellette (Democrat) is the incumbent, having won a close three-way race in 2024 with 40% of the vote."
+description: "The Eighth Bristol State Representative District includes Westport and parts of Fall River, Acushnet, Freetown and New Bedford. Jesse W. St. Gelais (R-Acushnet) won the seat in November 2026 with 51% of the vote."
 open-graph:
   image: "eighth-bristol.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Thirty-Third Middlesex"
 title: "Massachusetts Thirty-Third Middlesex State Representative District"
-description: "The Thirty-Third Middlesex State Representative District is located entirely within Malden, covering 18 precincts of the city. It is currently represented by Democrat Steven Ultrino of Malden, who has won every election since 2014, running unopposed in the most recent elections."
+description: "The Thirty-Third Middlesex State Representative District covers parts of Malden. Steven Ultrino (D-Malden) first won the seat in 2014 and was re-elected without opposition in 2026."
 open-graph:
   image: "thirty-third-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

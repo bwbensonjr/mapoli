@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Fifteenth Middlesex"
 title: "Massachusetts Fifteenth Middlesex State Representative District"
-description: "The Fifteenth Middlesex State Representative District in Massachusetts includes portions of Lexington, Winchester, and Woburn, with a population of 41,829. The district is currently represented by incumbent Democrat Michelle Ciccolo of Lexington, who has held the seat since 2018 and has run unopposed in recent elections."
+description: "The Fifteenth Middlesex State Representative District covers parts of Lexington, Woburn and Winchester. Michelle Ciccolo (D-Lexington) first won the seat in 2018 and was re-elected without opposition in 2026."
 open-graph:
   image: "fifteenth-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

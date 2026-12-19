@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "Second Plymouth and Norfolk"
 title: "Massachusetts Second Plymouth and Norfolk State Senate District"
-description: "The Massachusetts Second Plymouth and Norfolk State Senate District covers Avon, Brockton, East Bridgewater, Halifax, Hanson, parts of Randolph (precincts 1, 2, 3, 7, 8), and Whitman. The current incumbent is Michael D. Brady (D-Brockton), who won his most recent election in 2022 with 64% of the vote against Republican challenger Jim Gordon."
+description: "The Second Plymouth and Norfolk State Senate District includes Brockton, East Bridgewater, Whitman, Halifax, Hanson, Avon and parts of Randolph. Michael D. Brady (D-Brockton) first won the seat in 2022 and was re-elected unopposed in 2026."
 open-graph:
   image: "second-plymouth-and-norfolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

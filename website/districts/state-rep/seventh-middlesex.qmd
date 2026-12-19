@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Seventh Middlesex"
 title: "Massachusetts Seventh Middlesex State Representative District"
-description: "The Seventh Middlesex State Representative District is currently represented by Democrat Jack Patrick Lewis of Framingham. The district covers parts of Framingham and Ashland, with a population of about 43,673 people across 23 square miles."
+description: "The Seventh Middlesex State Representative District covers Ashland and parts of Framingham. Jack Patrick Lewis (D-Framingham) first won the seat in 2016 and was re-elected without opposition in 2026."
 open-graph:
   image: "seventh-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

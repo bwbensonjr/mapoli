@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "Second Middlesex"
 title: "Massachusetts Second Middlesex State Senate District"
-description: "The Massachusetts Second Middlesex State Senate District is currently represented by Democratic incumbent Patricia D. Jehlen of Somerville, who has held the seat since winning a special election in 2005. The district covers parts of Cambridge, Medford, Somerville, and Winchester, with a population of approximately 180,000 residents."
+description: "The Second Middlesex State Senate District covers Somerville, Medford and parts of Cambridge and Winchester. Erika Uyterhoeven (D-Somerville) won the seat in November 2026, running unopposed in a district with a partisan lean of D+33."
 open-graph:
   image: "second-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

@@ -9,7 +9,7 @@ params:
   office_name: "U.S. House"
   district_name: "Second"
 title: "Massachusetts Second U.S. House District"
-description: "This district is currently represented by Democratic incumbent James P. McGovern from Worcester, who has been consistently winning elections with 65-69% of the vote in recent years. The district covers a large portion of central Massachusetts including Worcester, Northampton, and numerous towns in western and central Massachusetts, encompassing both urban and rural areas."
+description: "Massachusetts' Second Congressional District spans 68 municipalities in central and western Massachusetts, including Worcester, Leominster, Northampton, Shrewsbury and Amherst. James P. McGovern (D-Worcester) first won the seat in 2012 and was re-elected without opposition in 2026."
 open-graph:
   image: "second.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

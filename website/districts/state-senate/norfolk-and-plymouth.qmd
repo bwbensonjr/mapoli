@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "Norfolk and Plymouth"
 title: "Massachusetts Norfolk and Plymouth State Senate District"
-description: "This Massachusetts Norfolk and Plymouth State Senate district is currently represented by John F. Keenan (D-Quincy), who has held the seat since 2010 and ran unopposed in the 2024 election. The district includes parts of Braintree, as well as Abington, Hanover, Holbrook, Quincy, and Rockland."
+description: "The Norfolk and Plymouth State Senate District includes Quincy, Rockland, Abington, Hanover, Holbrook and parts of Braintree. John F. Keenan (D-Quincy) first won the seat in 2010 and was re-elected in 2026 with 73% of the vote."
 open-graph:
   image: "norfolk-and-plymouth.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Eighteenth Essex"
 title: "Massachusetts Eighteenth Essex State Representative District"
-description: "The Massachusetts Eighteenth Essex State Representative District is currently represented by incumbent Democrat Tram T. Nguyen from Andover. The district includes parts of Andover, Boxford, North Andover, and Tewksbury, covering an area of 57 square miles with a population of approximately 46,164."
+description: "The Eighteenth Essex State Representative District covers parts of Andover, Tewksbury, North Andover and Boxford. Connor A. Murray (D-Andover) won the seat in November 2026 with 62% of the vote."
 open-graph:
   image: "eighteenth-essex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Sixth Essex"
 title: "Massachusetts Sixth Essex State Representative District"
-description: "The district encompasses Beverly and Wenham, with a population of 43,831. The incumbent is Democratic State Representative Jerald A. Parisella of Beverly, who has represented the district since 2010, consistently winning reelection, most recently with 71% of the vote in 2024."
+description: "The Sixth Essex State Representative District covers Beverly and parts of Wenham. Hannah Louise Bowen (D-Beverly) first won the seat in a 2025 special election and was re-elected unopposed in 2026."
 open-graph:
   image: "sixth-essex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2025-05-13 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

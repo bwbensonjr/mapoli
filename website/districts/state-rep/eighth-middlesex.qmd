@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Eighth Middlesex"
 title: "Massachusetts Eighth Middlesex State Representative District"
-description: "The Massachusetts Eighth Middlesex State Representative District includes Holliston, Hopkinton, parts of Millis (precincts 2, 3), and Sherborn. The incumbent is Democrat James Arena-DeRosa of Holliston, who was first elected in 2022 and is running unopposed for reelection in 2024."
+description: "The Eighth Middlesex State Representative District includes Hopkinton, Holliston, Sherborn and parts of Millis. James Arena-DeRosa (D-Holliston) first won the seat in 2022 and was re-elected without opposition in 2026."
 open-graph:
   image: "eighth-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

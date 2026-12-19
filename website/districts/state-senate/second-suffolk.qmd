@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "Second Suffolk"
 title: "Massachusetts Second Suffolk State Senate District"
-description: "This district is currently represented by incumbent State Senator Liz Miranda (D-Boston). The district encompasses parts of Boston, including sections of Dorchester, Roxbury, and parts of Jamaica Plain, with a diverse population that is 80% minority and 20% white."
+description: "The Second Suffolk State Senate District covers parts of Boston and is represented by Liz Miranda (D-Boston), who first won the seat in 2022 and was re-elected without opposition in 2026."
 open-graph:
   image: "second-suffolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

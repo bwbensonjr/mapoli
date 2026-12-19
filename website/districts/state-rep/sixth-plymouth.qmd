@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Sixth Plymouth"
 title: "Massachusetts Sixth Plymouth State Representative District"
-description: "The Massachusetts Sixth Plymouth State Representative District covers Duxbury, parts of Halifax, Hanson, Marshfield, and Pembroke, encompassing an area of 66 square miles with a population of 44,620. Republican Kenneth Sweezey is the current representative, having defeated Democrat Rebecca Coletta in the 2024 election with 53% of the vote."
+description: "The Sixth Plymouth State Representative District includes Duxbury and parts of Pembroke, Hanson, Marshfield and Halifax. Kenneth Sweezey (R-Duxbury) first won the seat in 2024 and was re-elected in 2026 with 54% of the vote."
 open-graph:
   image: "sixth-plymouth.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

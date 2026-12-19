@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "First Hampden"
 title: "Massachusetts First Hampden State Representative District"
-description: "The Massachusetts First Hampden State Representative District encompasses Brimfield, Holland, Palmer, Sturbridge, Wales, parts of Ware (precincts B and C), and Warren, covering 197 square miles in western Massachusetts. The district is currently represented by Republican incumbent Todd M. Smola of Warren, who has held the seat since 2004 and was most recently reelected in 2022 without opposition."
+description: "The First Hampden State Representative District covers Palmer, Sturbridge, Brimfield, Holland, Wales, Warren and parts of Ware. Todd M. Smola (R-Warren) first won the seat in 2004 and was re-elected without opposition in 2026."
 open-graph:
   image: "first-hampden.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

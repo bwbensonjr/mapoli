@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Fourteenth Norfolk"
 title: "Massachusetts Fourteenth Norfolk State Representative District"
-description: "The Massachusetts Fourteenth Norfolk State Representative District is represented by incumbent Democrat Alice Hanlon Peisch of Wellesley. The district includes parts of Lincoln, Wellesley, and Weston, covering about 34 square miles with a population of approximately 44,653 people."
+description: "The Fourteenth Norfolk State Representative District includes Wellesley, Weston and parts of Lincoln. Alice Hanlon Peisch (D-Wellesley) first won the seat in 2002 and was re-elected without opposition in 2026."
 open-graph:
   image: "fourteenth-norfolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

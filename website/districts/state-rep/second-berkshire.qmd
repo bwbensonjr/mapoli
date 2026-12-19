@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Second Berkshire"
 title: "Massachusetts Second Berkshire State Representative District"
-description: "The Massachusetts Second Berkshire State Representative District is represented by incumbent Democrat Tricia Farley-Bouvier of Pittsfield. The district encompasses portions of Pittsfield and has a population of 43,730."
+description: "The Second Berkshire State Representative District covers Pittsfield and is represented by Tricia Farley-Bouvier (D-Pittsfield), who first won the seat in 2022 and was re-elected without opposition in 2026."
 open-graph:
   image: "second-berkshire.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

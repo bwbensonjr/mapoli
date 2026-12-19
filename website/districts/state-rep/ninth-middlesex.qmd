@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Ninth Middlesex"
 title: "Massachusetts Ninth Middlesex State Representative District"
-description: "This district is represented by incumbent Thomas M. Stanley (Democrat) from Waltham. The Ninth Middlesex State Representative District is located entirely within Waltham, covering 14 precincts in the city."
+description: "The Ninth Middlesex State Representative District covers parts of Waltham and is held by Thomas M. Stanley (D-Waltham), who first won the seat in 2000 and was re-elected unopposed in 2026. The district has a population of about 44,000 and a partisan lean of D+19."
 open-graph:
   image: "ninth-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

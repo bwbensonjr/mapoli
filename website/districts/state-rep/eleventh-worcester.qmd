@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Eleventh Worcester"
 title: "Massachusetts Eleventh Worcester State Representative District"
-description: "The Massachusetts Eleventh Worcester State Representative District comprises Shrewsbury and parts of Westborough, covering 26 square miles with a population of 42,109. The current incumbent is Republican Hannah E. Kane of Shrewsbury, who has held the seat since winning a special election in 2015."
+description: "The Eleventh Worcester State Representative District covers Shrewsbury and parts of Westborough. Hannah E. Kane (R-Shrewsbury) first won the seat in a 2015 special election and was re-elected without opposition in 2026."
 open-graph:
   image: "eleventh-worcester.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

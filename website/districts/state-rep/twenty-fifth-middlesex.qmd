@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Twenty-Fifth Middlesex"
 title: "Massachusetts Twenty-Fifth Middlesex State Representative District"
-description: "The Massachusetts Twenty-Fifth Middlesex State Representative District is located entirely in Cambridge and is currently represented by Democratic incumbent Marjorie C. Decker. The district has been consistently held by Democrats, with Rep. Decker winning her elections with overwhelming majorities, often running unopposed."
+description: "The Twenty-Fifth Middlesex State Representative District covers parts of Cambridge, and Marjorie C. Decker (D-Cambridge) first won the seat in 2012. The district is home to about 42,000 people in 1.8 square miles and has a partisan lean of D+44."
 open-graph:
   image: "twenty-fifth-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

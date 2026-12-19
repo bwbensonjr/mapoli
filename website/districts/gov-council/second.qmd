@@ -9,7 +9,7 @@ params:
   office_name: "Governor's Council"
   district_name: "Second"
 title: "Massachusetts Second Governor's Council District"
-description: "The Massachusetts Second Governor's Council District is currently represented by Tamisha L. Civil (D-Stoughton), who won the seat in 2024 with 57% of the vote against Republican Francis T. Crimmins, Jr. The district covers numerous municipalities including parts of Braintree and multiple complete towns in eastern Massachusetts, with a population of approximately 871,355 residents."
+description: "The Second Governor's Council District spans 37 municipalities, including Framingham, Brockton, Attleboro, Randolph and Stoughton. Tamisha L. Civil (D-Stoughton) first won the seat in 2024 and was re-elected in 2026 with 64% of the vote."
 open-graph:
   image: "second.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

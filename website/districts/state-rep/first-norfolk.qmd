@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "First Norfolk"
 title: "Massachusetts First Norfolk State Representative District"
-description: "The First Norfolk State Representative District in Massachusetts covers parts of Quincy and Randolph, comprising about 49,065 residents across 13 square miles. The district is currently represented by Bruce J. Ayers, a Democrat from Quincy who has been consistently reelected without opposition since 2006, with his most recent contested election being in 2004."
+description: "The First Norfolk State Representative District covers parts of Quincy and Randolph. Bruce J. Ayers (D-Quincy) first won the seat in 1998 and was re-elected without opposition in 2026."
 open-graph:
   image: "first-norfolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

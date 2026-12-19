@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Third Bristol"
 title: "Massachusetts Third Bristol State Representative District"
-description: "The Massachusetts Third Bristol State Representative District encompasses parts of Taunton and Easton, with a population of 46,224. The current representative is Carol Ann Doherty, a Democrat from Taunton, who won the 2022 election with 57% of the vote against Republican Christopher P. Coute."
+description: "The Third Bristol State Representative District covers parts of Taunton and Easton. Lisa M. Field (D-Taunton) first won the seat in a 2025 special election and was re-elected in 2026 with 59% of the vote."
 open-graph:
   image: "third-bristol.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2025-06-10 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

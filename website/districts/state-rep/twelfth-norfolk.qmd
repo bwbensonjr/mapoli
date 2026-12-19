@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Twelfth Norfolk"
 title: "Massachusetts Twelfth Norfolk State Representative District"
-description: "The Massachusetts Twelfth Norfolk State Representative District is represented by incumbent Democrat John H. Rogers of Norwood, who has held the seat since at least 1992. The district covers the town of Norwood and several precincts in Walpole, with a population of about 44,415 people."
+description: "The Twelfth Norfolk State Representative District covers Norwood and parts of Walpole. John H. Rogers (D-Norwood) first won the seat in 1992 and was re-elected without opposition in 2026."
 open-graph:
   image: "twelfth-norfolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

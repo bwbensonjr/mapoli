@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Third Berkshire"
 title: "Massachusetts Third Berkshire State Representative District"
-description: "The Massachusetts Third Berkshire State Representative District covers 18 towns in western Massachusetts including Great Barrington, Lenox, and several other Berkshire County communities. The district is currently represented by Democrat Leigh Susan Davis of Great Barrington, who won the seat in 2024 with 57% of the vote against independent candidate Marybeth F. Mitts."
+description: "The Third Berkshire State Representative District covers 18 towns in western Massachusetts, including Great Barrington, Dalton, Lee and Lenox. Leigh Susan Davis (D-Great Barrington) first won the seat in 2024 and was re-elected unopposed in 2026."
 open-graph:
   image: "third-berkshire.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

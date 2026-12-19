@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Ninth Suffolk"
 title: "Massachusetts Ninth Suffolk State Representative District"
-description: "The Massachusetts Ninth Suffolk State Representative District is currently represented by Democratic incumbent John Francis Moran, who won a special election in 2023 with 100% of the vote. The district is located entirely in Boston, encompassing parts of 18 precincts within the city, and has a diverse population with 56% minority residents and 44% white residents."
+description: "The Ninth Suffolk State Representative District covers parts of Boston and is represented by John Francis Moran (D-Boston), who first won the seat in 2023 and was re-elected without opposition in 2026."
 open-graph:
   image: "ninth-suffolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

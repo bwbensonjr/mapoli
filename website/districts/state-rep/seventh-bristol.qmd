@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Seventh Bristol"
 title: "Massachusetts Seventh Bristol State Representative District"
-description: "The Massachusetts Seventh Bristol State Representative District is located in Fall River and is currently represented by Democrat Alan Silvia. The district has a population of about 40,266 with 35% minority residents and 21% living below poverty level."
+description: "The Seventh Bristol State Representative District covers parts of Fall River. Alan Silvia (D-Fall River) first won the seat in 2012 and was re-elected in 2026 with 64% of the vote."
 open-graph:
   image: "seventh-bristol.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

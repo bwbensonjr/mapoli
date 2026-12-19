@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Second Hampden"
 title: "Massachusetts Second Hampden State Representative District"
-description: "The Massachusetts Second Hampden State Representative District is represented by incumbent Brian M. Ashe (D-Longmeadow), who has held the seat since 2008. The district includes parts of East Longmeadow, Hampden, Longmeadow, Monson, and Springfield, covering approximately 72 square miles in western Massachusetts."
+description: "The Second Hampden State Representative District includes Longmeadow, Hampden and parts of East Longmeadow, Monson and Springfield. Brian M. Ashe (D-Longmeadow) first won the seat in 2008 and was re-elected in 2026 with 64% of the vote."
 open-graph:
   image: "second-hampden.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

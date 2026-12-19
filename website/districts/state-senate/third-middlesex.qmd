@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "Third Middlesex"
 title: "Massachusetts Third Middlesex State Senate District"
-description: "The Massachusetts Third Middlesex State Senate District is represented by incumbent Democrat Michael J. Barrett of Lexington, who has served since 2012 and has run unopposed in the last four elections. The district encompasses parts of Middlesex County, including Bedford, Carlisle, Chelmsford, Concord, parts of Lexington, Lincoln, Waltham, and Weston."
+description: "The Third Middlesex State Senate District covers Waltham, Chelmsford, Bedford, Concord, Weston, Lincoln, Carlisle and parts of Lexington. Michael J. Barrett (D-Lexington), who first won the seat in 2012, was re-elected unopposed in 2026."
 open-graph:
   image: "third-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

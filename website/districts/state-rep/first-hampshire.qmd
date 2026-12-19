@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "First Hampshire"
 title: "Massachusetts First Hampshire State Representative District"
-description: "This Massachusetts State Representative district, known as the First Hampshire District, includes Northampton and surrounding towns. The current incumbent is Lindsay N. Sabadosa (D-Northampton), who has represented the district since winning election in 2018 and has run unopposed in all her elections."
+description: "The First Hampshire State Representative District covers Northampton, Chesterfield, Cummington, Goshen, Hatfield, Plainfield, Westhampton, Williamsburg and Worthington. Lindsay N. Sabadosa (D-Northampton) first won the seat in 2018 and was re-elected unopposed in 2026."
 open-graph:
   image: "first-hampshire.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

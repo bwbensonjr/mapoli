@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Ninth Essex"
 title: "Massachusetts Ninth Essex State Representative District"
-description: "The Massachusetts Ninth Essex State Representative District is currently represented by Republican Donald H. Wong of Saugus, who has held the seat since 2010. The district encompasses parts of Lynn, Saugus, and Wakefield, covering 16 square miles with a population of approximately 44,901 residents."
+description: "The Ninth Essex State Representative District covers parts of Saugus, Wakefield and Lynn. Donald H. Wong (R-Saugus) first won the seat in 2010 and was re-elected in 2026 with 55% of the vote."
 open-graph:
   image: "ninth-essex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

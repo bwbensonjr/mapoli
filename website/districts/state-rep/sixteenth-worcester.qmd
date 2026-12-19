@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Sixteenth Worcester"
 title: "Massachusetts Sixteenth Worcester State Representative District"
-description: "Massachusetts Sixteenth Worcester State Representative District encompasses 13 precincts in Worcester. The current incumbent is Democrat Daniel M. Donahue of Worcester, who has represented the district since winning a special election in 2013 and has run unopposed in most recent elections."
+description: "The Sixteenth Worcester State Representative District covers parts of Worcester. Daniel M. Donahue (D-Worcester) first won the seat in a 2013 special election and was re-elected without opposition in 2026."
 open-graph:
   image: "sixteenth-worcester.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

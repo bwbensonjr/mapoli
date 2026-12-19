@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "Suffolk and Middlesex"
 title: "Massachusetts Suffolk and Middlesex State Senate District"
-description: "This Massachusetts state senate district, encompassing parts of Boston, Cambridge, Belmont, and Watertown, is currently represented by incumbent Democrat William N. Brownsberger from Belmont. The district has a population of approximately 174,633 residents and covers 17 square miles in the eastern part of the state."
+description: "The Suffolk and Middlesex State Senate District includes Watertown, Belmont and parts of Boston and Cambridge. William N. Brownsberger (D-Belmont) first won the seat in 2022 and was re-elected in 2026 with 91% of the vote."
 open-graph:
   image: "suffolk-and-middlesex.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

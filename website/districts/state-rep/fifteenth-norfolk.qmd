@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Fifteenth Norfolk"
 title: "Massachusetts Fifteenth Norfolk State Representative District"
-description: "The Massachusetts Fifteenth Norfolk State Representative District is located entirely in Brookline, encompassing 13 precincts. The current incumbent is Democratic Representative Tommy Vitolo of Brookline, who has represented the district since 2018 and has run unopposed in all of his elections."
+description: "The Fifteenth Norfolk State Representative District covers parts of Brookline, and Tommy Vitolo (D-Brookline) first won the seat in 2018. He was re-elected unopposed in 2026 in a district with a partisan lean of D+39 and about 46,000 residents."
 open-graph:
   image: "fifteenth-norfolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

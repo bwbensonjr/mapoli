@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "Hampden, Hampshire and Worcester"
 title: "Massachusetts Hampden, Hampshire and Worcester State Senate District"
-description: "This state senate district includes parts of Chicopee and Springfield, as well as several complete towns including Belchertown, East Longmeadow, Granby, Hampden, Longmeadow, Ludlow, Palmer, South Hadley, Warren, and Wilbraham. The district is currently represented by Democrat Jacob R. Oliveira of Ludlow, who first won the seat in 2022 with 56% of the vote and is running unopposed in 2024."
+description: "The Hampden, Hampshire and Worcester State Senate District spans 12 municipalities, including East Longmeadow, Ludlow, Longmeadow, South Hadley and parts of Springfield and Chicopee. Jacob R. Oliveira (D-Ludlow) first won the seat in 2022 and was re-elected without opposition in 2026."
 open-graph:
   image: "hampden-hampshire-and-worcester.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

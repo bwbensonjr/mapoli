@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Thirteenth Norfolk"
 title: "Massachusetts Thirteenth Norfolk State Representative District"
-description: "The Massachusetts Thirteenth Norfolk State Representative District includes all of Dover, parts of Medfield, and all of Needham, covering a predominantly white, affluent area with low poverty rates. The district is currently represented by Joshua Tarsky, a Democrat from Needham, who won the seat in 2024 with 61% of the vote after longtime Democratic representative Denise C. Garlick held the position from 2010 to 2022."
+description: "The Thirteenth Norfolk State Representative District includes Needham, Dover and parts of Medfield. Joshua Tarsky (D-Needham) first won the seat in 2024 and was re-elected without opposition in 2026."
 open-graph:
   image: "thirteenth-norfolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

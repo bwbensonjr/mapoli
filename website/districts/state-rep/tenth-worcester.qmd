@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Tenth Worcester"
 title: "Massachusetts Tenth Worcester State Representative District"
-description: "The Massachusetts Tenth Worcester State Representative District includes the towns of Hopedale, Mendon, and Milford. The current incumbent is Brian William Murray, a Democrat from Milford, who has represented the district since 2016 and has won his most recent elections unopposed."
+description: "The Tenth Worcester State Representative District covers Milford, Mendon and Hopedale. Brian W. Murray (D-Milford) first won the seat in 2016 and was re-elected unopposed in 2026."
 open-graph:
   image: "tenth-worcester.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

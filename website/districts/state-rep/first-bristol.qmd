@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "First Bristol"
 title: "Massachusetts First Bristol State Representative District"
-description: "The Massachusetts First Bristol State Representative District is currently represented by Republican Fred Jay Barrows from Mansfield, who has held the seat since winning a 2006 special election. The district includes portions of Foxborough, Mansfield, and Norton in southeastern Massachusetts."
+description: "The First Bristol State Representative District covers Foxborough and parts of Mansfield and Norton. Michael Chaisson (R-Foxborough) first won the seat in 2024 and was re-elected without opposition in 2026."
 open-graph:
   image: "first-bristol.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

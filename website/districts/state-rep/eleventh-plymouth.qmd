@@ -9,7 +9,7 @@ params:
   office_name: "State Representative"
   district_name: "Eleventh Plymouth"
 title: "Massachusetts Eleventh Plymouth State Representative District"
-description: "The Massachusetts Eleventh Plymouth State Representative District is located entirely within the city of Brockton, covering 11 precincts. The district is currently represented by incumbent Democratic State Representative Rita A. Mendes of Brockton, who was first elected in 2022 and is running unopposed in 2024."
+description: "The Eleventh Plymouth State Representative District covers parts of Brockton. Rita A. Mendes (D-Brockton) first won the seat in 2022 and was re-elected without opposition in 2026."
 open-graph:
   image: "eleventh-plymouth.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

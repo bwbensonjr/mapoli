@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "Middlesex and Norfolk"
 title: "Massachusetts Middlesex and Norfolk State Senate District"
-description: "The Massachusetts Middlesex and Norfolk State Senate District, represented by incumbent Karen E. Spilka (D-Ashland), encompasses the cities/towns of Ashland, Framingham, Holliston, Hopkinton, Medway, and Natick. Spilka has won re-election unopposed in the most recent elections."
+description: "The Middlesex and Norfolk State Senate District covers Framingham, Natick, Ashland, Hopkinton, Holliston and Medway. Karen E. Spilka (D-Ashland) first won the seat in 2022 and was re-elected without opposition in 2026."
 open-graph:
   image: "middlesex-and-norfolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "First Suffolk"
 title: "Massachusetts First Suffolk State Senate District"
-description: "The Massachusetts First Suffolk State Senate District is currently represented by Democratic incumbent Nicholas P. Collins from Boston. The district includes parts of Boston, covering 12 square miles with a population of 179,012, and encompasses a diverse area with 54% minority population."
+description: "The First Suffolk State Senate District covers parts of Boston. Nicholas P. Collins (D-Boston) was re-elected there without opposition in 2026."
 open-graph:
   image: "first-suffolk.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

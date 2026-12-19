@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "Third Bristol and Plymouth"
 title: "Massachusetts Third Bristol and Plymouth State Senate District"
-description: "The Third Bristol and Plymouth State Senate District, currently represented by Republican Kelly A. Dooner who narrowly defeated Democrat Joseph Richard Pacheco in 2024, covers ten communities in southeastern Massachusetts including Taunton, Wareham, Middleborough, and several other towns. The district has a predominantly white (83%) population with 43% classified as white working-class, and spans an area of 339 square miles."
+description: "The Third Bristol and Plymouth State Senate District covers 10 municipalities, including Taunton, Middleborough, Raynham and Wareham. It is represented by Kelly A. Dooner (R-Taunton), who first won the seat in 2024 and was re-elected without opposition in 2026."
 open-graph:
   image: "third-bristol-and-plymouth.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```

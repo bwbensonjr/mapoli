@@ -9,7 +9,7 @@ params:
   office_name: "State Senate"
   district_name: "Hampshire, Franklin and Worcester"
 title: "Massachusetts Hampshire, Franklin and Worcester State Senate District"
-description: "The Massachusetts Hampshire, Franklin and Worcester State Senate District is currently represented by incumbent Jo Comerford (D-Northampton) who has held the seat since 2018 and has run unopposed in recent elections. The district spans 25 municipalities in western Massachusetts including Amherst, Northampton, Greenfield, and surrounding towns, covering 783 square miles with approximately 160,574 residents."
+description: "The Hampshire, Franklin and Worcester State Senate District covers 25 municipalities, including Northampton, Amherst, Greenfield, Montague and Athol. Joanne M. Comerford (D-Northampton) first won the seat in 2018 and was re-elected without opposition in 2026."
 open-graph:
   image: "hampshire-franklin-and-worcester.png"
 twitter-card:
@@ -17,7 +17,7 @@ twitter-card:
 ---
 
 ```{r}
-# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+# data-fingerprint: pvi=2024 election=2026-11-03 census=2024 redistricting=2021 summary=2026-12-18
 library(here)
 source(here("_gen/legislative_info.R"))
 ```
