@@ -152,6 +152,41 @@ library(here)
 source(here("_gen/legislative_info.R"))
 ```
 
+### R environment
+
+Quarto starts the R process in the project directory, `website/`, and R reads
+the `.Rprofile` in its starting directory. The repo-root `.Rprofile` (which
+activates renv) therefore never runs during a render. `website/.Rprofile`
+fills that gap: it sets `RENV_PROJECT` to the repo root and sources
+`renv/activate.R`, so renders use the packages locked in the repo-root
+`renv.lock`. Code chunks still run with each page's own directory as the
+working directory.
+
+Check that the environment can render before a big refresh:
+
+```bash
+cd website
+Rscript -e 'library(here); source(here("_gen/legislative_info.R")); cat("ok\n")'
+```
+
+If `sf` or `terra` fails to load with a missing `libgdal.*.dylib`, they were
+built from source against a Homebrew GDAL that has since been upgraded.
+Reinstall them from the repo root. renv takes Posit Package Manager binaries
+when available; these bundle their own GDAL and do not depend on Homebrew:
+
+```bash
+Rscript -e 'renv::rebuild(c("sf", "terra"), recursive = FALSE, prompt = FALSE)'
+```
+
+To find any other compiled package linked to a missing Homebrew library:
+
+```bash
+for so in renv/library/*/R-*/*/*/libs/*.so; do
+  otool -L "$so" | awk 'NR>1 {print $1}' | grep '^/opt/homebrew' |
+    while read d; do [ -e "$d" ] || echo "$so -> $d"; done
+done
+```
+
 ### Two `here()` roots
 
 R's `here()` resolves differently depending on where it is called:
@@ -216,7 +251,8 @@ keeps whatever PNG is already in `docs/`.
 
 `_quarto.yml` runs `./_fix_sitemap.sh` after rendering. It rewrites
 `docs/sitemap.xml` to drop entries with relative URLs, change `/index.html`
-to `/`, and remove duplicates. It can be run on its own:
+to `/`, and remove duplicates. It also runs after single-file renders. It can
+be run on its own:
 
 ```bash
 cd website && ./_fix_sitemap.sh ../docs
@@ -392,12 +428,8 @@ Before committing, spot-check a few changed pages in `docs/` and confirm
   the datasets.
 - **Headless Chrome.** The PNG step needs a Chrome that `webshot2` (via
   `chromote`) can find.
-- **Which R library a render uses.** renv is activated by the repo-root
-  `.Rprofile` only. Quarto starts R in `website/`, which has no `.Rprofile`,
-  so a render uses the user/system library rather than the renv library
-  unless something else points R at renv. `legislative_info.R` needs
-  tidyverse, gt, sf, tmap, quarto, here, htmlwidgets and webshot2 in
-  whichever library is active. (Checked December 2026: R started in
-  `website/` stopped at `library(quarto)` because the package was missing.
-  With renv active, the renv-cached `sf` failed to load because it was built
-  against a Homebrew GDAL (`libgdal.38.dylib`) that is no longer installed.)
+- **Source-built spatial packages break on Homebrew upgrades.** An `sf` or
+  `terra` compiled from source links against Homebrew's GDAL and stops
+  loading when `brew upgrade` bumps GDAL's library version (this happened in
+  December 2026, `libgdal.38` to `libgdal.39`). See
+  [R environment](#r-environment) for the fix.

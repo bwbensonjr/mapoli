@@ -315,6 +315,7 @@ uv run python generate_pages.py
 ### R Dependencies
 - Uses `renv` for package management at the **project root**
 - Restore packages with `renv::restore()` from the project root
+- `website/.Rprofile` activates the same renv library for Quarto renders, which start R in `website/` (see `website/_gen/README.md`, "R environment")
 - Key packages: tidyverse, sf, tmap, gt, quarto, tidycensus, tigris, here
 
 ### Python Dependencies
