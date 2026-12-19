@@ -1,71 +1,309 @@
-# Website page generation
+# Website generation
 
-District pages are produced in two steps:
+This document describes how the mapoli site (https://mapoli.us) is built: what
+is generated from what, which tool runs at which level, when a page actually
+re-executes, and the workflows for common updates. It reflects the code as of
+December 2026; see [Known issues](#known-issues-and-gotchas) for places where
+the code and the intended workflow disagree.
 
-1. **`generate_pages.py`** writes a thin `.qmd` per district from
-   `website/_gen/district_page.qmd`, filling in the office/district, the short
-   description (summary), and a **data fingerprint**.
-2. **`quarto render`** turns each `.qmd` into HTML under `../docs/`. The page's
-   maps, demographics, and election tables are computed at render time by
-   `legislative_info.R`, which loads everything from the published
-   **ma-election-db** dataset (`https://bwbensonjr.github.io/ma-election-db/data/`).
+## The big picture
 
-Quarto runs with `execute: freeze: auto`, so a page is re-rendered only when its
-`.qmd` source changes. The data fingerprint (a composite of the temporal keys
-that drive the page — `pvi` / `election` / `census` / `redistricting` /
-`summary`) is embedded in the `.qmd` precisely so that a change in the
-underlying data changes the `.qmd` and triggers a re-render of just that
-district.
+The site is built in two levels, and there is a third, invisible level of
+caching that decides how much work the second level does.
 
-## Changing a district's short description and rendering its page
+```
+ ma-election-db (published over HTTP)        mapoli repo (local files)
+ https://bwbensonjr.github.io/                gis/geojson/*.geojson
+   ma-election-db/data/...                    R/*.R  (shared data modules)
+          |                                   website/_gen/*.qmd (templates)
+          |                                           |
+          v                                           v
+ +--------------------------------------------------------------------+
+ | Level 1: page generation (Python)                                  |
+ |   website/_gen/generate_pages.py                                   |
+ |   reads: PVI, summaries, election dates, vintage keys (HTTP)       |
+ |   writes: website/districts/<office>/<district>.qmd   (217 files)  |
+ |           website/districts/<office>/index.qmd        (4 files)    |
+ +--------------------------------------------------------------------+
+          |
+          v
+ +--------------------------------------------------------------------+
+ | Level 2: rendering (Quarto + R)                                    |
+ |   quarto render  (run from website/)                               |
+ |   each page sources website/_gen/legislative_info.R, which         |
+ |   sources R/*.R and loads every dataset (HTTP + local GeoJSON)     |
+ |   writes: docs/**/*.html, docs/**/*.png, docs/sitemap.xml          |
+ +--------------------------------------------------------------------+
+          |                        ^
+          |      Level 2.5: freeze | (website/_freeze/, freeze: auto)
+          |      skips execution of pages whose .qmd is unchanged,
+          |      but only on a full-project render
+          v
+ docs/  ->  GitHub Pages  ->  mapoli.us   (docs/CNAME)
+```
 
-The short description ("summary") lives in the **ma-election-db** repo, not
-here. The end-to-end workflow spans both repos.
+Level 1 is a plain string-substitution step: the templates are Quarto
+documents with Python `%(name)s` placeholders. Its output is a set of thin
+`.qmd` files that hold almost no content: front matter, a description, a data
+fingerprint, and R chunks that call into `legislative_info.R`. Everything you
+see on a district page (maps, tables, incumbent) is computed by R at Level 2.
 
-### 1. Edit the summary in ma-election-db
+## Page inventory
 
-The source of truth is `data/district_summaries.csv` in the sibling
-`ma-election-db` checkout. It is keyed by `(office, district, effective_date)`,
-where `effective_date` is ISO `YYYY-MM-DD`. The summary in effect for a district
-is the row with the most recent `effective_date` that is on or before today.
+| Page(s) | Source `.qmd` | How the `.qmd` is produced | Data fingerprint? |
+|---|---|---|---|
+| 217 district pages | `website/districts/<office>/<district>.qmd` | `generate_pages.py` from `_gen/district_page.qmd` | Yes |
+| 4 office pages | `website/districts/<office>/index.qmd` | `generate_pages.py` from `_gen/office_page.qmd` | No |
+| District directory | `website/districts/index.qmd` | Hand-maintained | No |
+| Home page | `website/index.qmd` | Hand-maintained (includes the primary summary table) | No |
+| 2026 primaries | `website/primaries-2026.qmd` | Hand-maintained | No |
+| About | `website/about.qmd` | Hand-maintained, no R code | n/a |
 
-There are two ways to change it:
+Office slugs (directory names) are `state-rep`, `state-senate`, `gov-council`,
+`us-house`. The district slug is the district name lowercased, spaces to `-`,
+`&` to `and`, commas removed (e.g. `first`, `sixth-middlesex`,
+`barnstable-dukes-and-nantucket`). `generate_pages.py:district_slug()` and
+`R/district_utils.R:district_slug()` must agree, because the R side builds the
+links between pages.
 
-- **Correction** (fix wording, no need to preserve the old text): edit the
-  `summary` cell of the existing row in place, leaving `effective_date` as-is.
-- **Versioned update** (the district materially changed — redistricting,
-  special election, new incumbent — and you want to keep the prior text): add a
-  **new row** for that `(office, district)` with a later `effective_date` and
-  the new summary. The newer row wins; the old one is preserved as history.
+The set of files Quarto renders is listed explicitly under `project.render` in
+`website/_quarto.yml`. A new top-level page must be added there.
 
-Either way the new text ends up embedded in the generated `.qmd`, so the page
-will re-render.
+Not in use: `_gen/city_town_page.qmd` and `_gen/generate_muni_pages.py` are an
+unfinished start on per-municipality pages. The generator never writes a file,
+and the R functions the template calls (`city_town_map()`,
+`save_city_town_map_image()`, `city_town_districts()`) do not exist in
+`legislative_info.R`.
 
-`office` / `district` must use the canonical values, e.g. office
-`U.S. House` with district `First` (ordinal words, not `1`), or
-`State Representative` with `Sixth Middlesex`. (U.S. House and Governor's
-Council districts are ordinal words here.)
+## Level 1: `generate_pages.py`
 
-### 2. Publish ma-election-db
+Run from the repo root (the script locates files with `pyprojroot`, but `uv`
+needs `--project website` to find `website/pyproject.toml`):
 
-mapoli reads the **published** CSV over HTTP, so the edit must be committed,
-pushed, and deployed by GitHub Pages before mapoli will see it:
+```bash
+uv run --project website python website/_gen/generate_pages.py
+uv run --project website python website/_gen/generate_pages.py --office "State Senate"
+uv run --project website python website/_gen/generate_pages.py \
+    --office "U.S. House" --district "First"
+```
+
+`--district` requires `--office` and takes the canonical district name
+(ordinal words: `First`, not `1`).
+
+What it does:
+
+1. **Builds the district universe** from the most recent `pvi_year` in
+   `pvi/ma_district_pvi.csv.gz`. Every row there becomes a page, so the PVI
+   file, not a district list in this repo, decides which 217 pages exist.
+2. **Picks each district's summary** from `district_summaries.csv`: the row
+   with the latest `effective_date` on or before today. A district with no
+   summary gets an empty description.
+3. **Computes a data fingerprint** per district (see below).
+4. **Writes the office `index.qmd`** for each office it touches, from
+   `office_page.qmd`, filling `office_name` and a fixed description from
+   `OFFICE_DESCRIPTION`.
+5. **Writes each district `.qmd`** from `district_page.qmd`, filling
+   `office_name`, `district_name`, `description` (the summary),
+   `image_name` (`<district-slug>.png`) and `data_fingerprint`.
+
+District names coming from the dataset are normalized with `fix_district()`,
+a port of `R/district_utils.R:fix_district()` (`&` to `and`, digits to
+ordinal words). Keep the two in sync.
+
+The `districts/` directory at the repo root contains an older, unrelated
+`generate_pages.py` that reads `districts/ma_leg_dists_w_summary.csv`. The
+website does not use it.
+
+### The data fingerprint
+
+Each district `.qmd` carries a comment in its first R chunk:
+
+```r
+# data-fingerprint: pvi=2024 election=2024-11-05 census=2024 redistricting=2021 summary=2023-01-04
+```
+
+| Key | Source | Scope |
+|---|---|---|
+| `pvi` | max `pvi_year` in `pvi/ma_district_pvi.csv.gz` | all districts |
+| `election` | latest `election_date` for the district in `ma_general_election_summaries.csv.gz` | per district |
+| `census` | max `census_year` in `demographics/ma_district_demographics.csv.gz` | all districts |
+| `redistricting` | max `redistricting_year` in `precinct/ma_precinct_district.csv.gz` | all districts |
+| `summary` | `effective_date` of the summary in effect | per district |
+
+The fingerprint exists to change the `.qmd` text when the data behind a page
+changes, because freeze (below) only watches the `.qmd`. Being readable, it
+also makes a `git diff` of a regenerated `.qmd` say why the page will
+re-render.
+
+It captures the keys only, not the values. Data that changes without moving
+one of these keys does not change the fingerprint. Examples: correcting vote
+counts in an existing election, a demographic revision within the same
+`census_year`, or editing a summary in place without a new `effective_date`
+(that last case still changes the `.qmd`, because the summary text itself is
+embedded as the description).
+
+## Level 2: Quarto render
+
+`website/` is the Quarto project (`_quarto.yml`), with `output-dir: ../docs`.
+Every page with R code starts with:
+
+```r
+library(here)
+source(here("_gen/legislative_info.R"))
+```
+
+### Two `here()` roots
+
+R's `here()` resolves differently depending on where it is called:
+
+- Inside a `.qmd`, `here()` starts at `website/`, because `here` 1.0.2 treats
+  a directory containing `_quarto.yml` as a project root. So
+  `here("_gen/legislative_info.R")` is `website/_gen/legislative_info.R`.
+- `legislative_info.R` then calls
+  `here::i_am("website/_gen/legislative_info.R")`, which resets the root to
+  the repo root. From that point on, `here("R/...")`, `here("gis/...")` and
+  `here("docs/...")` refer to repo-root paths.
+
+Any new hand-written page must source `legislative_info.R` the same way, and
+code that runs before that `source()` sees `website/` as the root.
+
+### What `legislative_info.R` loads
+
+Sourcing it loads all data once per page (each page is a separate R
+session, so every page re-downloads the datasets):
+
+| Data | Loader (in `R/ma_district_data.R`) | Source |
+|---|---|---|
+| Precinct-to-district map | `load_precinct_districts()` | `precinct/ma_precinct_district.csv.gz` |
+| District PVI (all years) | `load_district_pvi()` | `pvi/ma_district_pvi.csv.gz` |
+| General election summaries | `load_legislative_elections()` | `ma_general_election_summaries.csv.gz` |
+| District summaries | `load_district_summaries()` | `district_summaries.csv` |
+| Precinct demographics | `load_precinct_demographics()` | `demographics/ma_precinct_demographics.csv.gz` |
+| District demographics | `load_office_demographics()` (called by tables) | `demographics/ma_district_demographics.csv.gz` |
+| 2026 primary candidates | `load_primary_2026_candidates()` | `ap_results/primary_2026/ma_primary_2026_candidates.csv.gz` |
+| District boundaries | `load_office_geometry()` | local `gis/geojson/{house2021,senate2021,govcouncil2021,congressma118}.geojson` |
+| Precinct boundaries | `load_precinct_geometry()` | local `gis/geojson/wards_pcts_subs_2022.geojson` |
+
+CSV paths are relative to `MA_ELECTION_DB_URL`
+(`https://bwbensonjr.github.io/ma-election-db/data/`), so the site reads the
+**published** ma-election-db, never the sibling checkout. A change in
+ma-election-db is invisible to mapoli until it is pushed and GitHub Pages has
+deployed it. Geometry is the exception: it comes from this repo's `gis/`.
+
+`legislative_info.R` joins these into `legislative_district_info` with
+`build_district_info()` and defines the functions the templates call:
+`district_map()`, `district_demographics()`, `district_precincts()`,
+`district_elections()`, `office_map()`, `office_table_political()`,
+`office_table_demographic()`, `office_district_links()`,
+`simple_office_table()`, and the `primary_2026_*` functions used by the home
+and primaries pages.
+
+### Side effect: social-card images
+
+District and office pages have a hidden chunk that renders the map to a PNG
+with `htmlwidgets::saveWidget()` and `webshot2::webshot()` (headless Chrome).
+The PNG is written straight into `docs/` with `here("docs/districts", ...)`,
+outside Quarto's control:
+
+- district: `docs/districts/<office>/<district-slug>.png`
+- office: `docs/districts/<office>/statewide-map.png`
+
+The front matter's `open-graph.image` / `twitter-card.image` point at those
+files. Because they are written only when the chunk executes, a frozen page
+keeps whatever PNG is already in `docs/`.
+
+### Post-render: sitemap cleanup
+
+`_quarto.yml` runs `./_fix_sitemap.sh` after rendering. It rewrites
+`docs/sitemap.xml` to drop entries with relative URLs, change `/index.html`
+to `/`, and remove duplicates. It can be run on its own:
+
+```bash
+cd website && ./_fix_sitemap.sh ../docs
+```
+
+## Level 2.5: freeze
+
+`_quarto.yml` sets `execute: freeze: auto`. Quarto stores each page's
+computed output under `website/_freeze/<path>/` (committed to git) and, on a
+later render, reuses it instead of re-running R if the page's `.qmd` has not
+changed.
+
+**Freeze only applies to a full-project render.** From the Quarto docs: an
+incremental render "of either a single document or a project sub-directory"
+always executes code. So:
+
+| Command (from `website/`) | Executes R for |
+|---|---|
+| `quarto render` | only pages whose `.qmd` changed since they were frozen |
+| `quarto render districts/us-house/first.qmd` | that page, always |
+| `quarto render districts/us-house/` | every page in that directory, always |
+| `find districts -name "*.qmd" -exec quarto render {} \;` | every page, always (217+ separate renders) |
+
+Consequences:
+
+- The fingerprint scheme pays off only with a plain `quarto render` from
+  `website/`. That is the command to use after regenerating `.qmd` files.
+- Pages without a fingerprint (the four office pages, `districts/index.qmd`,
+  `index.qmd`, `primaries-2026.qmd`) never re-execute on a full render when
+  only data changes. Refresh them with a targeted render, e.g.
+  `quarto render districts/state-rep/index.qmd`, or by changing their
+  `.qmd`.
+- Changes to `legislative_info.R` or `R/*.R` do not invalidate freeze either.
+  After changing how pages are computed, render the affected pages
+  explicitly, or delete `website/_freeze/` (or the relevant subdirectory)
+  and run a full `quarto render`.
+
+## The `_Makefile`
+
+`website/_Makefile` has three targets, written for two different working
+directories:
+
+| Target | Command | Works from |
+|---|---|---|
+| `generate_qmd_pages` | `uv run --project website python website/_gen/generate_pages.py` | repo root |
+| `render_html` | `find website/districts -name "*.qmd" -exec quarto render {} \;` | repo root |
+| `fix_sitemap` | `./_fix_sitemap.sh ../docs` | `website/` |
+
+So from the repo root: `make -f website/_Makefile generate_qmd_pages`. Note
+that `render_html` renders file by file, which bypasses freeze and
+re-executes every district and office page.
+
+## Workflows
+
+### Change one district's short description
+
+The short description ("summary") lives in **ma-election-db**, not here, so
+this spans both repos.
+
+**1. Edit the summary in ma-election-db.** The source of truth is
+`data/district_summaries.csv` in the sibling `ma-election-db` checkout, keyed
+by `(office, district, effective_date)` with ISO dates. Two ways to change it:
+
+- **Correction** (fix wording, no need to keep the old text): edit the
+  `summary` cell of the existing row in place, leaving `effective_date`
+  as-is.
+- **Versioned update** (the district materially changed: redistricting,
+  special election, new incumbent): add a **new row** for that
+  `(office, district)` with a later `effective_date`. The newer row wins and
+  the old one stays as history.
+
+`office` / `district` must use canonical values, e.g. office `U.S. House` with
+district `First`, or `State Representative` with `Sixth Middlesex`.
+
+**2. Publish ma-election-db.** mapoli reads the published CSV over HTTP:
 
 ```bash
 cd ../ma-election-db
 git add data/district_summaries.csv
 git commit -m "Update <office> <district> summary"
 git push
-# Optional: refresh the SQLite copy too (page generation does not need it)
-#   Rscript build_sqlite.R
 ```
 
-Wait for the GitHub Pages deploy to finish (usually under a minute) before the
-next step — otherwise the generator will read the old text.
+Wait for the GitHub Pages deploy to finish (usually under a minute), or the
+generator will read the old text.
 
-### 3. Regenerate that district's .qmd in mapoli
-
-`--district` requires `--office`. Pass the canonical district name:
+**3. Regenerate that district's `.qmd`:**
 
 ```bash
 cd ../mapoli
@@ -73,46 +311,93 @@ uv run --project website python website/_gen/generate_pages.py \
     --office "U.S. House" --district "First"
 ```
 
-This rewrites the single file
-`website/districts/<office-slug>/<district-slug>.qmd` with the new description
-and an updated fingerprint. `git diff` on that file should show the description
-change (and possibly the `summary=` key in the fingerprint, if you used a new
-`effective_date`).
+`git diff website/districts/us-house/first.qmd` should show the new
+description, and a new `summary=` key if you added a versioned row. This also
+rewrites `website/districts/us-house/index.qmd` (normally with no diff).
 
-The office slugs are `state-rep`, `state-senate`, `gov-council`, `us-house`.
-The district slug is the district name lowercased, spaces → `-`, `&` → `and`,
-commas removed (e.g. `First`, `sixth-middlesex`,
-`barnstable-dukes-and-nantucket`).
-
-### 4. Render the page to HTML
+**4. Render the page:**
 
 ```bash
 cd website
 quarto render districts/us-house/first.qmd
 ```
 
-Output is written to `../docs/districts/us-house/first.html` (per
-`output-dir: ../docs` in `_quarto.yml`). Because the `.qmd` changed in step 3,
-`freeze: auto` re-executes the page; an unchanged `.qmd` would be skipped.
+Output goes to `docs/districts/us-house/first.html` (plus `first.png`).
 
-Then commit the regenerated `.qmd` and the rendered output in mapoli:
+**5. Commit** the `.qmd`, the updated `_freeze` entry, and the output:
 
 ```bash
 cd ..
-git add website/districts/us-house/first.qmd docs/districts/us-house/first.html
+git add website/districts/us-house/first.qmd website/_freeze/districts/us-house/first \
+    docs/districts/us-house/
 git commit -m "Re-render U.S. House First district page"
 git push
 ```
 
-## Regenerating everything
+### Refresh the site after a dataset-wide update
 
-To regenerate all 217 `.qmd` files (e.g. after a dataset-wide change) and render
-the whole site:
+After new election results, a new PVI year, new demographics, or a batch of
+new summaries land in the published ma-election-db:
 
 ```bash
-uv run --project website python website/_gen/generate_pages.py   # all districts
-find website/districts -name "*.qmd" -exec quarto render {} \;    # freeze skips unchanged
+# 1. From the repo root: regenerate all 217 district .qmd files and 4 office pages
+uv run --project website python website/_gen/generate_pages.py
+git diff --stat website/districts     # which fingerprints/descriptions changed
+
+# 2. From website/: full-project render; freeze re-executes only changed pages
+cd website
+quarto render
+
+# 3. Pages with no fingerprint do not pick up data changes on their own
+quarto render index.qmd
+quarto render primaries-2026.qmd
+quarto render districts/index.qmd
+for o in state-rep state-senate gov-council us-house; do
+    quarto render districts/$o/index.qmd
+done
 ```
 
-Only the districts whose fingerprint changed will actually re-execute; the rest
-are served from the Quarto freeze cache.
+If the change is in how pages are computed (`legislative_info.R`, `R/*.R`,
+templates' R chunks) rather than in data keys, the fingerprints will not
+move; delete `website/_freeze/districts` and run `quarto render` to
+re-execute every district page.
+
+Before committing, spot-check a few changed pages in `docs/` and confirm
+`docs/sitemap.xml` was rewritten by the post-render script.
+
+## Known issues and gotchas
+
+- **Every page depends on every dataset.** `legislative_info.R` calls all
+  of its loaders when sourced, so a moved or missing file in the published
+  ma-election-db breaks every page that executes R, not just the pages that
+  use that file. (This happened when ma-election-db moved `primary_2026/` to
+  `ap_results/primary_2026/` in November 2026.) A quick check that a path is
+  live: `curl -sI <MA_ELECTION_DB_URL><path> | head -1`.
+- **The 2026 primary content is time-bound.** The home page section and
+  `primaries-2026.qmd` describe the September 1, 2026 primary, which is past.
+  They need a decision (remove, archive, or replace with general results)
+  as part of the next refresh.
+- **Freeze vs. per-file rendering.** `make render_html` and the older advice
+  to `find ... -exec quarto render` re-execute every page; use a plain
+  `quarto render` to get the benefit of the fingerprints.
+- **Pages without fingerprints** (office, directory, home, primaries) go
+  stale silently on a full render. See the refresh workflow.
+- **Fingerprints track keys, not values.** A revision inside an existing
+  election, census year, or PVI year needs an explicit re-render.
+- **Duplicated logic across languages.** `fix_district()` and
+  `district_slug()` exist in both `generate_pages.py` and
+  `R/district_utils.R`; a change to one must be made in the other.
+- **Network dependency.** Both levels download data at run time from
+  `bwbensonjr.github.io`; rendering fails offline, and each page re-downloads
+  the datasets.
+- **Headless Chrome.** The PNG step needs a Chrome that `webshot2` (via
+  `chromote`) can find.
+- **Which R library a render uses.** renv is activated by the repo-root
+  `.Rprofile` only. Quarto starts R in `website/`, which has no `.Rprofile`,
+  so a render uses the user/system library rather than the renv library
+  unless something else points R at renv. `legislative_info.R` needs
+  tidyverse, gt, sf, tmap, quarto, here, htmlwidgets and webshot2 in
+  whichever library is active. (Checked December 2026: R started in
+  `website/` stopped at `library(quarto)` because the package was missing.
+  With renv active, the renv-cached `sf` failed to load because it was built
+  against a Homebrew GDAL (`libgdal.38.dylib`) that is no longer installed.)
