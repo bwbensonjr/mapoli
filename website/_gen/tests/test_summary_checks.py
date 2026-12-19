@@ -88,6 +88,34 @@ def test_prior_officeholder_mention_flagged():
     assert any("mentions prior officeholder 'Nguyen'" in f for f in flags)
 
 
+SAME_SURNAME = {
+    "district": "Worcester and Middlesex",
+    "officeholder": {
+        "display": "John R. Cronin, Jr. (D-Fitchburg)",
+        "last_name": "Cronin",
+        "first_won": 2026,
+        "new_in_2026": True,
+    },
+    "prior_officeholder": {"display": "John J. Cronin (D-Fitchburg)", "last_name": "Cronin"},
+    "latest_election": {"date": "2026-11-03", "candidates": [{"percent": 80}]},
+}
+
+
+def test_prior_with_same_surname_matched_by_full_name():
+    ok = "John R. Cronin, Jr. (D-Fitchburg) won the seat in November 2026 with 80% of the vote."
+    assert not any("prior" in f for f in validate_summary(ok, SAME_SURNAME))
+    bad = ok + " He succeeds John J. Cronin."
+    assert any("mentions prior officeholder 'John J. Cronin'" in f
+               for f in validate_summary(bad, SAME_SURNAME))
+
+
+def test_small_decimals_accept_one_place_rounding():
+    ok = GOOD.replace("since 2009", "since 2009, in 1.4 square miles")
+    assert not any("numbers" in f for f in validate_summary(ok, FACT))
+    bad = GOOD.replace("since 2009", "since 2009, in 1.5 square miles")
+    assert any("1.5" in f for f in validate_summary(bad, FACT))
+
+
 def test_numbers_must_come_from_fact_sheet():
     ok = GOOD.replace("since 2009", "since 2009 and won 100% in 2026")
     assert not any("numbers not in fact sheet" in f for f in validate_summary(ok, FACT))

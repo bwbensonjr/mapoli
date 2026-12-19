@@ -79,13 +79,16 @@ def number_supported(value, is_percent, allowed):
     """True if a number in a summary is backed by some fact-sheet value.
 
     Years and small counts must match exactly; percentages may differ by one
-    point (rounding); other quantities (population, area, income) may be
-    rounded to within 2%.
+    point (rounding); small decimals (areas under 10 square miles, written
+    to one decimal place) may differ by the rounding, 0.05; other quantities
+    (population, area, income) may be rounded to within 2%.
     """
     if 1900 <= value <= 2100 and value == int(value) and not is_percent:
         return value in allowed
     if is_percent:
         return any(abs(value - a) <= 1.0 for a in allowed)
+    if value < 100 and value != int(value):
+        return any(abs(value - a) <= 0.05 + 1e-9 for a in allowed)
     if value < 100:
         return value in allowed
     return any(a > 0 and abs(value - a) / a <= 0.02 for a in allowed)
@@ -131,8 +134,12 @@ def validate_summary(summary, fact):
         flags.append(f"does not name officeholder {holder.get('last_name')!r}")
 
     prior = fact.get("prior_officeholder") or {}
-    if prior.get("last_name") and contains_name(text, prior["last_name"]):
-        flags.append(f"mentions prior officeholder {prior['last_name']!r}")
+    prior_name = prior.get("last_name")
+    if prior_name and prior_name.lower() == (holder.get("last_name") or "").lower():
+        # Same surname as the new officeholder: look for the full name instead
+        prior_name = (prior.get("display") or "").split(" (")[0] or None
+    if prior_name and contains_name(text, prior_name):
+        flags.append(f"mentions prior officeholder {prior_name!r}")
 
     allowed = fact_numbers(fact)
     unsupported = [
