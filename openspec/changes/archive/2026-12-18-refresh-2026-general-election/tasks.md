@@ -49,8 +49,8 @@
 
 ## 7. Integration checks
 
-- [ ] 7.1 After the site deploys, verify `https://mapoli.us/sitemap.xml` and five sampled page URLs (including one office index page) return 200, and the office page's canonical URL returns 200 without a redirect
-- [ ] 7.2 Run `openspec validate refresh-2026-general-election --strict` and verify it passes
+- [x] 7.1 After the site deploys, verify `https://mapoli.us/sitemap.xml` and five sampled page URLs (including one office index page) return 200, and the office page's canonical URL returns 200 without a redirect
+- [x] 7.2 Run `openspec validate refresh-2026-general-election --strict` and verify it passes
 
 ## Workflow follow-up
 
