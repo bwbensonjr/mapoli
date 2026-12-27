@@ -1583,11 +1583,11 @@ Northbridge,-,3,Ninth Worcester,Worcester & Hampden,2,Seventh,858.0208862016573,
 Northbridge,-,4,Ninth Worcester,Worcester & Hampden,2,Seventh,1026.2090667952737,978.262599469496,697.5437665782493,928.7694719074028,953,1067
 Northbridge,-,5,Ninth Worcester,Worcester & Hampden,2,Seventh,956.901776976448,840.4358599738122,700.5750546279055,791.2160360140605,841,999
 Northfield,-,1,Second Franklin,"Hampshire, Franklin and Worcester",2,Eighth,1211,592,1013,533,1179,689
-Norton,-,1,Fourth Bristol,Bristol and Norfolk,4,Second,1290,1077,996,1035,1016,956
-Norton,-,2,Fourth Bristol,Bristol and Norfolk,4,Second,1273,1038,971,977,1283,1208
-Norton,-,3,First Bristol,Bristol and Norfolk,4,Second,1316.3322766218275,997.46114090478045,1066.582457862059,932.7652382226892,1283,1208
-Norton,-,4,First Bristol,Bristol and Norfolk,4,Second,1315.6677233781725,1005.5388590952198,931.4175421379408,886.2347617773108,1069,1007
-Norton,-,5,First Bristol,Bristol and Norfolk,4,Second,723,617,590,597,695,654
+Norton,-,1,Fourth Bristol,Bristol and Norfolk,4,Second,1290,1077,996,1035,1085,1103
+Norton,-,2,Fourth Bristol,Bristol and Norfolk,4,Second,1273,1038,971,977,1201,1056
+Norton,-,3,First Bristol,Bristol and Norfolk,4,Second,1316.3322766218275,997.46114090478045,1066.582457862059,932.7652382226892,1207,1070
+Norton,-,4,First Bristol,Bristol and Norfolk,4,Second,1315.6677233781725,1005.5388590952198,931.4175421379408,886.2347617773108,1148,1106
+Norton,-,5,First Bristol,Bristol and Norfolk,4,Second,723,617,590,597,678,693
 Norwell,-,1,Fifth Plymouth,First Plymouth & Norfolk,9,Fourth,1357,966,1003,926,1200,947
 Norwell,-,2,Fifth Plymouth,First Plymouth & Norfolk,9,Fourth,1479,1039,1130,991,1341,1097
 Norwell,-,3,Fourth Plymouth,First Plymouth & Norfolk,9,Fourth,1455,915,1144,920,1383,886

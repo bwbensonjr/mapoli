@@ -36,7 +36,7 @@ State Representative,Fifth Suffolk,5th Suffolk,D+37,37.37099425293046
 State Representative,Fifth Worcester,5th Worcester,R+4,-4.109918060503115
 State Representative,First Barnstable,1st Barnstable,D+11,10.95319772217448
 State Representative,First Berkshire,1st Berkshire,D+17,16.790556878620688
-State Representative,First Bristol,1st Bristol,D+8,7.547209052382986
+State Representative,First Bristol,1st Bristol,D+8,7.5350378345141245
 State Representative,First Essex,1st Essex,D+14,14.369170130136366
 State Representative,First Franklin,1st Franklin,D+24,23.610433703863553
 State Representative,First Hampden,1st Hampden,R+3,-2.948641469389318
@@ -53,7 +53,7 @@ State Representative,Fourteenth Norfolk,14th Norfolk,D+26,26.216994822713747
 State Representative,Fourteenth Suffolk,14th Suffolk,D+30,30.47402303165132
 State Representative,Fourteenth Worcester,14th Worcester,D+15,15.090236656743883
 State Representative,Fourth Barnstable,4th Barnstable,D+19,19.17802968782366
-State Representative,Fourth Bristol,4th Bristol,R+2,-1.8720657640736824
+State Representative,Fourth Bristol,4th Bristol,R+2,-1.8803616297943304
 State Representative,Fourth Essex,4th Essex,D+12,11.741635333670263
 State Representative,Fourth Hampden,4th Hampden,EVEN,-0.3976457315406523
 State Representative,Fourth Middlesex,4th Middlesex,D+15,15.430600534800288
@@ -134,13 +134,13 @@ State Representative,Thirteenth Norfolk,13th Norfolk,D+25,25.167533242032636
 State Representative,Thirteenth Suffolk,13th Suffolk,D+20,20.02048881911377
 State Representative,Thirteenth Worcester,13th Worcester,D+18,17.931933535709444
 State Representative,Thirtieth Middlesex,30th Middlesex,D+12,12.006489684580778
-State Representative,Thirty-Fifth Middlesex,Thirty-5th Middlesex,D+21,20.93820374884944
-State Representative,Thirty-First Middlesex,Thirty-1st Middlesex,D+15,14.88095383836776
-State Representative,Thirty-Fourth Middlesex,Thirty-4th Middlesex,D+32,32.13904068076408
-State Representative,Thirty-Second Middlesex,Thirty-2nd Middlesex,D+20,20.21137813826417
-State Representative,Thirty-Seventh Middlesex,Thirty-7th Middlesex,D+22,21.658715710360298
-State Representative,Thirty-Sixth Middlesex,Thirty-6th Middlesex,R+1,-1.3437822130037411
-State Representative,Thirty-Third Middlesex,Thirty-3rd Middlesex,D+22,21.75462237371607
+State Representative,Thirty-Fifth Middlesex,35th Middlesex,D+21,20.93820374884944
+State Representative,Thirty-First Middlesex,31st Middlesex,D+15,14.88095383836776
+State Representative,Thirty-Fourth Middlesex,34th Middlesex,D+32,32.13904068076408
+State Representative,Thirty-Second Middlesex,32nd Middlesex,D+20,20.21137813826417
+State Representative,Thirty-Seventh Middlesex,37th Middlesex,D+22,21.658715710360298
+State Representative,Thirty-Sixth Middlesex,36th Middlesex,R+1,-1.3437822130037411
+State Representative,Thirty-Third Middlesex,33rd Middlesex,D+22,21.75462237371607
 State Representative,Twelfth Bristol,12th Bristol,R+4,-3.906338726189023
 State Representative,Twelfth Essex,12th Essex,D+5,5.101521832852751
 State Representative,Twelfth Hampden,12th Hampden,D+6,6.365518143554672
@@ -150,17 +150,17 @@ State Representative,Twelfth Plymouth,12th Plymouth,D+2,1.958533053062572
 State Representative,Twelfth Suffolk,12th Suffolk,D+38,38.32711596561465
 State Representative,Twelfth Worcester,12th Worcester,D+8,7.6983773553922275
 State Representative,Twentieth Middlesex,20th Middlesex,D+4,4.124059686428949
-State Representative,Twenty-Eighth Middlesex,Twenty-8th Middlesex,D+17,17.04208786819762
-State Representative,Twenty-Fifth Middlesex,Twenty-5th Middlesex,D+44,43.83274567908123
-State Representative,Twenty-First Middlesex,Twenty-1st Middlesex,D+17,16.575544501110095
-State Representative,Twenty-Fourth Middlesex,Twenty-4th Middlesex,D+32,32.4025364207801
-State Representative,Twenty-Ninth Middlesex,Twenty-9th Middlesex,D+35,35.341904736686026
-State Representative,Twenty-Second Middlesex,Twenty-2nd Middlesex,D+2,2.3574020739756008
-State Representative,Twenty-Seventh Middlesex,Twenty-7th Middlesex,D+40,40.20586051555074
-State Representative,Twenty-Sixth Middlesex,Twenty-6th Middlesex,D+39,38.943071882759114
-State Representative,Twenty-Third Middlesex,Twenty-3rd Middlesex,D+31,30.892554878958112
+State Representative,Twenty-Eighth Middlesex,28th Middlesex,D+17,17.04208786819762
+State Representative,Twenty-Fifth Middlesex,25th Middlesex,D+44,43.83274567908123
+State Representative,Twenty-First Middlesex,21st Middlesex,D+17,16.575544501110095
+State Representative,Twenty-Fourth Middlesex,24th Middlesex,D+32,32.4025364207801
+State Representative,Twenty-Ninth Middlesex,29th Middlesex,D+35,35.341904736686026
+State Representative,Twenty-Second Middlesex,22nd Middlesex,D+2,2.3574020739756008
+State Representative,Twenty-Seventh Middlesex,27th Middlesex,D+40,40.20586051555074
+State Representative,Twenty-Sixth Middlesex,26th Middlesex,D+39,38.943071882759114
+State Representative,Twenty-Third Middlesex,23rd Middlesex,D+31,30.892554878958112
 State Senate,"Berkshire, Hampden, Franklin and Hampshire","Berkshire, Hampden, Franklin and Hampshire",D+18,18.186788229768613
-State Senate,Bristol and Norfolk,Bristol and Norfolk,D+9,9.47839616473235
+State Senate,Bristol and Norfolk,Bristol and Norfolk,D+9,9.47451281341768
 State Senate,Cape and Islands,Cape and Islands,D+14,14.409380508630342
 State Senate,Fifth Middlesex,5th Middlesex,D+17,17.355988873109883
 State Senate,First Bristol and Plymouth,1st Bristol and Plymouth,R+1,-1.4599731568909535
@@ -203,14 +203,14 @@ Governor's Council,Eighth,Eighth,D+13,13.46386864998539
 Governor's Council,Fifth,Fifth,D+10,10.18103838710439
 Governor's Council,First,First,D+5,5.031921466265398
 Governor's Council,Fourth,Fourth,D+20,19.67748016859413
-Governor's Council,Second,Second,D+14,13.634628748448218
+Governor's Council,Second,Second,D+14,13.63392292600446
 Governor's Council,Seventh,Seventh,D+6,6.386092810654754
 Governor's Council,Sixth,Sixth,D+22,22.287634553879965
 Governor's Council,Third,Third,D+25,24.667141203761688
 U.S. House,1,1,D+8,8.278990832539012
 U.S. House,2,2,D+13,13.207655762446946
 U.S. House,3,3,D+11,11.12362101660336
-U.S. House,4,4,D+12,11.553235203889578
+U.S. House,4,4,D+12,11.552357757979726
 U.S. House,5,5,D+24,23.86286204636846
 U.S. House,6,6,D+12,11.535712763737603
 U.S. House,7,7,D+34,34.00849263714911

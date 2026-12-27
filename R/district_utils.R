@@ -3,6 +3,23 @@
 
 library(tidyverse)
 
+#' Replace the leading word of each name when it is a key of `ordinal_map`
+#'
+#' Only a whole first word is matched. Replacing substrings anywhere in
+#' the name turns "18th Essex" into "1Eighth Essex" (it matches "8th") and
+#' "Thirty-Second Middlesex" into "Thirty-2nd Middlesex" (it matches
+#' "Second").
+#' @param name Character vector of district names
+#' @param ordinal_map Named character vector from ordinal to replacement
+#' @return `name` with a leading ordinal converted; other names unchanged
+convert_leading_ordinal <- function(name, ordinal_map) {
+    leading_word <- str_extract(name, "^\\S+")
+    converted <- unname(ordinal_map[leading_word])
+    if_else(is.na(converted),
+            name,
+            str_c(converted, str_remove(name, "^\\S+")))
+}
+
 #' Convert word ordinals to numeric format
 #' @param name District name with word ordinals
 #' @return District name with numeric ordinals (e.g., "1st Bristol")
@@ -21,7 +38,7 @@ word_to_numeric_ordinal <- function(name) {
         "Thirty-Fourth" = "34th", "Thirty-Fifth" = "35th", "Thirty-Sixth" = "36th",
         "Thirty-Seventh" = "37th"
     )
-    str_replace_all(name, ordinal_map)
+    convert_leading_ordinal(name, ordinal_map)
 }
 
 #' Convert numeric ordinals to word format
@@ -42,7 +59,7 @@ numeric_to_word_ordinal <- function(name) {
         "34th" = "Thirty-Fourth", "35th" = "Thirty-Fifth", "36th" = "Thirty-Sixth",
         "37th" = "Thirty-Seventh"
     )
-    str_replace_all(name, ordinal_map)
+    convert_leading_ordinal(name, ordinal_map)
 }
 
 #' Normalize ampersand to "and" for consistency
