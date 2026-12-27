@@ -7,22 +7,22 @@ source(here("R/district_utils.R"))
 source(here("R/precinct_utils.R"))
 source(here("R/pvi_utils.R"))
 
-pres_24 <- read_csv("../results/MA-President-2024-11-05.csv") %>%
+## Tidy precinct results from results/ma_results.py: one row per
+## (city_town, ward, precinct, name), where name is the ticket as
+## electionstats lists it ("Harris/ Walz", "Trump/ Vance").
+pres_24 <- read_csv("../results/MA-President-2024-11-05.csv",
+                    col_types = cols(ward = col_character(),
+                                     precinct = col_character())) %>%
     fill_missing_ward_precinct() %>%
-    select(-c(office, district)) %>%
     mutate(city_town = unabbreviate_compass(city_town),
-           receiver = str_replace(receiver,
-                                  "Alice R. Harris",
-                                  "Harris_24"),
-           receiver = str_replace(receiver,
-                                  "Kamala Harris",
-                                  "Harris_24"),
-           receiver = str_replace(receiver,
-                                  "Donald J. Trump",
-                                  "Trump_24")) %>%
-    filter(receiver %in% c("Harris_24", "Trump_24")) %>%
+           name = case_when(
+               str_starts(name, "Harris/") ~ "Harris_24",
+               str_starts(name, "Trump/") ~ "Trump_24",
+               .default = name
+           )) %>%
+    filter(name %in% c("Harris_24", "Trump_24")) %>%
     pivot_wider(id_cols=c(city_town, ward, precinct),
-                names_from=receiver,
+                names_from=name,
                 values_from=votes) %>%
     combine_precincts(combine_24)
 
